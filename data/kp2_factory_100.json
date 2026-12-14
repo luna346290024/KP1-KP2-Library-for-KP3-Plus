@@ -1,0 +1,907 @@
+{
+  "device": "Korg Kaoss Pad 2 (KP2, 2002)",
+  "total_programs": 100,
+  "source_manual": "https://cdn.korg.com/us/support/download/files/25177b0a94d413179eb79fc6a76d8406.pdf",
+  "programs": [
+    {
+      "program_number": "00",
+      "midi_pc": 0,
+      "group": "FILTER",
+      "name": "Low Pass Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "comment": ""
+    },
+    {
+      "program_number": "01",
+      "midi_pc": 1,
+      "group": "FILTER",
+      "name": "3 Band Isolator",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "-",
+      "comment": ""
+    },
+    {
+      "program_number": "02",
+      "midi_pc": 2,
+      "group": "FILTER",
+      "name": "Fuzz Distortion",
+      "x_axis": "Low-Mid",
+      "y_axis": "Hi Level",
+      "comment": ""
+    },
+    {
+      "program_number": "03",
+      "midi_pc": 3,
+      "group": "FILTER",
+      "name": "High/Low Pass Filter + Pan",
+      "x_axis": "HPF-LPF, L-R Pan",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "04",
+      "midi_pc": 4,
+      "group": "FILTER",
+      "name": "Multi Isolator",
+      "x_axis": "Low-Hi",
+      "y_axis": "Mid Level",
+      "comment": ""
+    },
+    {
+      "program_number": "05",
+      "midi_pc": 5,
+      "group": "FILTER",
+      "name": "Distortion + Isolator",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "Distortion",
+      "comment": ""
+    },
+    {
+      "program_number": "06",
+      "midi_pc": 6,
+      "group": "FILTER",
+      "name": "Manual Phaser",
+      "x_axis": "Frequency",
+      "y_axis": "Resonance",
+      "comment": ""
+    },
+    {
+      "program_number": "07",
+      "midi_pc": 7,
+      "group": "FILTER",
+      "name": "Radio",
+      "x_axis": "Low-Mid",
+      "y_axis": "Overdrive",
+      "comment": ""
+    },
+    {
+      "program_number": "08",
+      "midi_pc": 8,
+      "group": "FILTER",
+      "name": "High Pass Filter + Distortion",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Distortion",
+      "comment": ""
+    },
+    {
+      "program_number": "09",
+      "midi_pc": 9,
+      "group": "FILTER",
+      "name": "Voice Filter",
+      "x_axis": "Vowel",
+      "y_axis": "Overdrive",
+      "comment": ""
+    },
+    {
+      "program_number": "10",
+      "midi_pc": 10,
+      "group": "MOD",
+      "name": "Flanger",
+      "x_axis": "Delay Time",
+      "y_axis": "Resonance, Reverb",
+      "comment": ""
+    },
+    {
+      "program_number": "11",
+      "midi_pc": 11,
+      "group": "MOD",
+      "name": "Vibrato",
+      "x_axis": "Speed",
+      "y_axis": "Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "12",
+      "midi_pc": 12,
+      "group": "MOD",
+      "name": "Phaser",
+      "x_axis": "Speed",
+      "y_axis": "Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "13",
+      "midi_pc": 13,
+      "group": "MOD",
+      "name": "Auto Pan",
+      "x_axis": "Speed",
+      "y_axis": "Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "14",
+      "midi_pc": 14,
+      "group": "MOD",
+      "name": "Pitch Shifter",
+      "x_axis": "Pitch",
+      "y_axis": "Reverb",
+      "comment": ""
+    },
+    {
+      "program_number": "15",
+      "midi_pc": 15,
+      "group": "MOD",
+      "name": "Flanger + Filter",
+      "x_axis": "Speed",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "16",
+      "midi_pc": 16,
+      "group": "MOD",
+      "name": "Slicer",
+      "x_axis": "Speed",
+      "y_axis": "Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "17",
+      "midi_pc": 17,
+      "group": "MOD",
+      "name": "Step Phaser",
+      "x_axis": "Mod Step",
+      "y_axis": "Resonance",
+      "comment": ""
+    },
+    {
+      "program_number": "18",
+      "midi_pc": 18,
+      "group": "MOD",
+      "name": "LFO Wah",
+      "x_axis": "Speed",
+      "y_axis": "Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "19",
+      "midi_pc": 19,
+      "group": "MOD",
+      "name": "Harmonic Pitch Shifter",
+      "x_axis": "Root-min3rd-Maj3rd-4th-5th",
+      "y_axis": "Reverb",
+      "comment": ""
+    },
+    {
+      "program_number": "20",
+      "midi_pc": 20,
+      "group": "DELAY",
+      "name": "Tape Echo",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Level, Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "21",
+      "midi_pc": 21,
+      "group": "DELAY",
+      "name": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Tone",
+      "comment": ""
+    },
+    {
+      "program_number": "22",
+      "midi_pc": 22,
+      "group": "DELAY",
+      "name": "Hi-Fi Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "23",
+      "midi_pc": 23,
+      "group": "DELAY",
+      "name": "Feedback Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback, Input Attenuation",
+      "comment": ""
+    },
+    {
+      "program_number": "24",
+      "midi_pc": 24,
+      "group": "DELAY",
+      "name": "Multi Tap Delay",
+      "x_axis": "Tone",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "25",
+      "midi_pc": 25,
+      "group": "DELAY",
+      "name": "Special Echo",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "26",
+      "midi_pc": 26,
+      "group": "DELAY",
+      "name": "Ping Pong Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "27",
+      "midi_pc": 27,
+      "group": "DELAY",
+      "name": "Talk Mod + Delay",
+      "x_axis": "Vowel",
+      "y_axis": "Over Drive",
+      "comment": ""
+    },
+    {
+      "program_number": "28",
+      "midi_pc": 28,
+      "group": "DELAY",
+      "name": "Filter + Delay",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "29",
+      "midi_pc": 29,
+      "group": "DELAY",
+      "name": "Dub Echo",
+      "x_axis": "Delay Time",
+      "y_axis": "Tone",
+      "comment": ""
+    },
+    {
+      "program_number": "30",
+      "midi_pc": 30,
+      "group": "REVERB",
+      "name": "Hall Reverb",
+      "x_axis": "Tone",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "31",
+      "midi_pc": 31,
+      "group": "REVERB",
+      "name": "Spring Reverb",
+      "x_axis": "Tone",
+      "y_axis": "Reverb Time",
+      "comment": ""
+    },
+    {
+      "program_number": "32",
+      "midi_pc": 32,
+      "group": "REVERB",
+      "name": "Room Reverb",
+      "x_axis": "Tone",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "33",
+      "midi_pc": 33,
+      "group": "REVERB",
+      "name": "Gate Reverb",
+      "x_axis": "Tone",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "34",
+      "midi_pc": 34,
+      "group": "REVERB",
+      "name": "3 Band Hall Reverb",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "Reverb Time",
+      "comment": ""
+    },
+    {
+      "program_number": "35",
+      "midi_pc": 35,
+      "group": "REVERB",
+      "name": "3 Band Gate Reverb",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "36",
+      "midi_pc": 36,
+      "group": "REVERB",
+      "name": "Delay + Reverb",
+      "x_axis": "Delay Time",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "37",
+      "midi_pc": 37,
+      "group": "REVERB",
+      "name": "Talk Mod + Reverb",
+      "x_axis": "Vowel",
+      "y_axis": "Over Drive",
+      "comment": ""
+    },
+    {
+      "program_number": "38",
+      "midi_pc": 38,
+      "group": "REVERB",
+      "name": "Filter + Reverb",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "39",
+      "midi_pc": 39,
+      "group": "REVERB",
+      "name": "3D Pan",
+      "x_axis": "L-R Pan",
+      "y_axis": "Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "40",
+      "midi_pc": 40,
+      "group": "SFX",
+      "name": "Reverse Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "41",
+      "midi_pc": 41,
+      "group": "SFX",
+      "name": "Step Modulation",
+      "x_axis": "Mod Depth",
+      "y_axis": "FX Level",
+      "comment": ""
+    },
+    {
+      "program_number": "42",
+      "midi_pc": 42,
+      "group": "SFX",
+      "name": "Ring Modulation + Filter",
+      "x_axis": "Ring Frequency",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "43",
+      "midi_pc": 43,
+      "group": "SFX",
+      "name": "Dual Pitch Shift",
+      "x_axis": "L Ch Pitch",
+      "y_axis": "R Ch Pitch",
+      "comment": ""
+    },
+    {
+      "program_number": "44",
+      "midi_pc": 44,
+      "group": "SFX",
+      "name": "Tremolo + Delay",
+      "x_axis": "Delay Time, Speed",
+      "y_axis": "Tremolo-Delay Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "45",
+      "midi_pc": 45,
+      "group": "SFX",
+      "name": "Reverse + Pitch Shifter",
+      "x_axis": "Pitch",
+      "y_axis": "Delay Time",
+      "comment": ""
+    },
+    {
+      "program_number": "46",
+      "midi_pc": 46,
+      "group": "SFX",
+      "name": "Broken Modulation",
+      "x_axis": "Frequency",
+      "y_axis": "Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "47",
+      "midi_pc": 47,
+      "group": "SFX",
+      "name": "Ring + Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Ring-Delay Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "48",
+      "midi_pc": 48,
+      "group": "SFX",
+      "name": "High Speed Modulation",
+      "x_axis": "Frequency",
+      "y_axis": "Phaser-Tremolo Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "49",
+      "midi_pc": 49,
+      "group": "SFX",
+      "name": "Aqua",
+      "x_axis": "Speed",
+      "y_axis": "FX Level",
+      "comment": ""
+    },
+    {
+      "program_number": "50",
+      "midi_pc": 50,
+      "group": "BPM FX",
+      "name": "Tempo Delay",
+      "x_axis": "1/4Beat-1/2Beat-1/3Beat-3/4Beat",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "51",
+      "midi_pc": 51,
+      "group": "BPM FX",
+      "name": "3 Band Tempo Delay",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "52",
+      "midi_pc": 52,
+      "group": "BPM FX",
+      "name": "Tempo Delay + Isolator",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "Dry-Wet Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "53",
+      "midi_pc": 53,
+      "group": "BPM FX",
+      "name": "Feedback Tempo Delay",
+      "x_axis": "1/4Beat-1/2Beat-3/4Beat-1Beat",
+      "y_axis": "Feedback, Input Attenuation",
+      "comment": ""
+    },
+    {
+      "program_number": "54",
+      "midi_pc": 54,
+      "group": "BPM FX",
+      "name": "Gate Reverb + Tempo Delay",
+      "x_axis": "Low-Mid-Hi",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "55",
+      "midi_pc": 55,
+      "group": "BPM FX",
+      "name": "BPM Filter",
+      "x_axis": "2Beat-1Beat-1/2Beat-1/4Beat",
+      "y_axis": "Resonance",
+      "comment": ""
+    },
+    {
+      "program_number": "56",
+      "midi_pc": 56,
+      "group": "BPM FX",
+      "name": "BPM Phaser",
+      "x_axis": "2Beat-1Beat-1/2Beat-1/4Beat",
+      "y_axis": "Resonance",
+      "comment": ""
+    },
+    {
+      "program_number": "57",
+      "midi_pc": 57,
+      "group": "BPM FX",
+      "name": "BPM Flanger",
+      "x_axis": "8Beat-4Beat-2Beat-1Beat",
+      "y_axis": "Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "58",
+      "midi_pc": 58,
+      "group": "BPM FX",
+      "name": "BPM Slice",
+      "x_axis": "1Beat-1/2Beat-1/4Beat-1/8Beat",
+      "y_axis": "Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "59",
+      "midi_pc": 59,
+      "group": "BPM FX",
+      "name": "BPM Step Phaser",
+      "x_axis": "Frequency",
+      "y_axis": "Resonance",
+      "comment": ""
+    },
+    {
+      "program_number": "60",
+      "midi_pc": 60,
+      "group": "BPM FX",
+      "name": "BPM Looper",
+      "x_axis": "1/4Beat-1/2Beat-1Beat-2Beat",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "61",
+      "midi_pc": 61,
+      "group": "BPM FX",
+      "name": "BPM Rhythm Gate",
+      "x_axis": "Pattern 1-2-3-4",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "62",
+      "midi_pc": 62,
+      "group": "BPM PTN",
+      "name": "House",
+      "x_axis": "Pattern 1-2-3-4",
+      "y_axis": "Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "63",
+      "midi_pc": 63,
+      "group": "BPM PTN",
+      "name": "Beat Box",
+      "x_axis": "Pattern 1-2-3-4",
+      "y_axis": "Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "64",
+      "midi_pc": 64,
+      "group": "BPM PTN",
+      "name": "Tribal",
+      "x_axis": "Decay Time",
+      "y_axis": "Mod Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "65",
+      "midi_pc": 65,
+      "group": "BPM PTN",
+      "name": "Electro",
+      "x_axis": "Mod Depth",
+      "y_axis": "Delay Level, Decay Time",
+      "comment": ""
+    },
+    {
+      "program_number": "66",
+      "midi_pc": 66,
+      "group": "BPM PTN",
+      "name": "Octave Bass Synth",
+      "x_axis": "Pitch",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "67",
+      "midi_pc": 67,
+      "group": "BPM PTN",
+      "name": "5th Dimension Synth",
+      "x_axis": "Pattern 1-2, Resonance",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "68",
+      "midi_pc": 68,
+      "group": "BPM PTN",
+      "name": "Hard Sync Synth",
+      "x_axis": "Pitch",
+      "y_axis": "Modulator Pitch",
+      "comment": ""
+    },
+    {
+      "program_number": "69",
+      "midi_pc": 69,
+      "group": "BPM PTN",
+      "name": "Bleep Synth",
+      "x_axis": "Pitch",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "70",
+      "midi_pc": 70,
+      "group": "SYNTH",
+      "name": "Laser Sword",
+      "x_axis": "Pitch",
+      "y_axis": "Modulation",
+      "comment": ""
+    },
+    {
+      "program_number": "71",
+      "midi_pc": 71,
+      "group": "SYNTH",
+      "name": "Sci-Fi",
+      "x_axis": "Pitch",
+      "y_axis": "Modulation",
+      "comment": ""
+    },
+    {
+      "program_number": "72",
+      "midi_pc": 72,
+      "group": "SYNTH",
+      "name": "Ambient",
+      "x_axis": "Pitch",
+      "y_axis": "OSC Level, Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "73",
+      "midi_pc": 73,
+      "group": "SYNTH",
+      "name": "Cosmic",
+      "x_axis": "Pitch",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "74",
+      "midi_pc": 74,
+      "group": "SYNTH",
+      "name": "Drop",
+      "x_axis": "Speed",
+      "y_axis": "Pitch",
+      "comment": ""
+    },
+    {
+      "program_number": "75",
+      "midi_pc": 75,
+      "group": "SYNTH",
+      "name": "Electric Bird",
+      "x_axis": "Pitch",
+      "y_axis": "Mod Depth",
+      "comment": ""
+    },
+    {
+      "program_number": "76",
+      "midi_pc": 76,
+      "group": "SYNTH",
+      "name": "Spacy",
+      "x_axis": "Pitch",
+      "y_axis": "OSC Level, Reverb Level",
+      "comment": ""
+    },
+    {
+      "program_number": "77",
+      "midi_pc": 77,
+      "group": "SYNTH",
+      "name": "Horror",
+      "x_axis": "Pitch",
+      "y_axis": "Echo Feedback",
+      "comment": ""
+    },
+    {
+      "program_number": "78",
+      "midi_pc": 78,
+      "group": "SYNTH",
+      "name": "Twilight",
+      "x_axis": "Pitch",
+      "y_axis": "Modulation",
+      "comment": ""
+    },
+    {
+      "program_number": "79",
+      "midi_pc": 79,
+      "group": "SYNTH",
+      "name": "Siren",
+      "x_axis": "Speed",
+      "y_axis": "Echo Level",
+      "comment": ""
+    },
+    {
+      "program_number": "80",
+      "midi_pc": 80,
+      "group": "SYNTH",
+      "name": "Saw OSC",
+      "x_axis": "Pitch",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "81",
+      "midi_pc": 81,
+      "group": "SYNTH",
+      "name": "Sine OSC",
+      "x_axis": "Pitch",
+      "y_axis": "OSC Level",
+      "comment": ""
+    },
+    {
+      "program_number": "82",
+      "midi_pc": 82,
+      "group": "SYNTH",
+      "name": "Voice OSC",
+      "x_axis": "Pitch",
+      "y_axis": "Formant",
+      "comment": ""
+    },
+    {
+      "program_number": "83",
+      "midi_pc": 83,
+      "group": "SYNTH",
+      "name": "Pad Drum 1",
+      "x_axis": "Pitch",
+      "y_axis": "Snare-Tom Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "84",
+      "midi_pc": 84,
+      "group": "SYNTH",
+      "name": "Pad Drum 2",
+      "x_axis": "Pitch",
+      "y_axis": "Bass Drum-Snare Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "85",
+      "midi_pc": 85,
+      "group": "VOCODER",
+      "name": "High Pitch",
+      "x_axis": "Pitch",
+      "y_axis": "2nd Voice Level",
+      "comment": ""
+    },
+    {
+      "program_number": "86",
+      "midi_pc": 86,
+      "group": "VOCODER",
+      "name": "Low Pitch",
+      "x_axis": "Pitch",
+      "y_axis": "2nd Voice Level",
+      "comment": ""
+    },
+    {
+      "program_number": "87",
+      "midi_pc": 87,
+      "group": "VOCODER",
+      "name": "Auto Tuning 12",
+      "x_axis": "Transpose (-12 - +12)",
+      "y_axis": "-",
+      "comment": ""
+    },
+    {
+      "program_number": "88",
+      "midi_pc": 88,
+      "group": "VOCODER",
+      "name": "Auto Tuning Pentatonic",
+      "x_axis": "Transpose (-12 - +12)",
+      "y_axis": "-",
+      "comment": ""
+    },
+    {
+      "program_number": "89",
+      "midi_pc": 89,
+      "group": "VOCODER",
+      "name": "Root and 5th",
+      "x_axis": "Pitch",
+      "y_axis": "1st-2nd Voice Balance",
+      "comment": ""
+    },
+    {
+      "program_number": "90",
+      "midi_pc": 90,
+      "group": "SAMPLE/PLAY",
+      "name": "Loop 1",
+      "x_axis": "Loop End Time",
+      "y_axis": "Playback Level",
+      "comment": ""
+    },
+    {
+      "program_number": "91",
+      "midi_pc": 91,
+      "group": "SAMPLE/PLAY",
+      "name": "Forward Reverse",
+      "x_axis": "Reverse-Forward",
+      "y_axis": "Playback Level",
+      "comment": ""
+    },
+    {
+      "program_number": "92",
+      "midi_pc": 92,
+      "group": "SAMPLE/PLAY",
+      "name": "Forward Reverse (High Speed)",
+      "x_axis": "Reverse-Forward",
+      "y_axis": "Playback Level",
+      "comment": ""
+    },
+    {
+      "program_number": "93",
+      "midi_pc": 93,
+      "group": "SAMPLE/PLAY",
+      "name": "Scratch + Filter",
+      "x_axis": "Scratch",
+      "y_axis": "Cutoff Frequency",
+      "comment": ""
+    },
+    {
+      "program_number": "94",
+      "midi_pc": 94,
+      "group": "SAMPLE/PLAY",
+      "name": "Loop 2",
+      "x_axis": "Loop Start Time",
+      "y_axis": "Playback Level",
+      "comment": ""
+    },
+    {
+      "program_number": "95",
+      "midi_pc": 95,
+      "group": "SAMPLE/PLAY",
+      "name": "Forward Reverse + Delay",
+      "x_axis": "Reverse-Forward",
+      "y_axis": "Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "96",
+      "midi_pc": 96,
+      "group": "SAMPLE/PLAY",
+      "name": "Scratch + BPM Delay",
+      "x_axis": "Scratch",
+      "y_axis": "Delay Level",
+      "comment": ""
+    },
+    {
+      "program_number": "97",
+      "midi_pc": 97,
+      "group": "SAMPLE/PLAY",
+      "name": "Loop + Pan",
+      "x_axis": "L-R Pan",
+      "y_axis": "Loop End Time",
+      "comment": ""
+    },
+    {
+      "program_number": "98",
+      "midi_pc": 98,
+      "group": "SAMPLE/PLAY",
+      "name": "Forward Reverse + Pan",
+      "x_axis": "L-R Pan",
+      "y_axis": "Reverse-Forward",
+      "comment": ""
+    },
+    {
+      "program_number": "99",
+      "midi_pc": 99,
+      "group": "SAMPLE/PLAY",
+      "name": "Time Stretch",
+      "x_axis": "Slow-Fast Tempo",
+      "y_axis": "Playback Level",
+      "comment": ""
+    }
+  ]
+}

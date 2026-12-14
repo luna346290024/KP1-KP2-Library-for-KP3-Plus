@@ -1,0 +1,547 @@
+{
+  "device": "Korg Kaoss Pad 1 (KP1, 1999)",
+  "total_programs": 60,
+  "source_manual": "https://cdn.korg.com/us/support/download/files/fd2645eec4f900367d527ada23948924.pdf",
+  "programs": [
+    {
+      "program_number": "01",
+      "midi_pc": 0,
+      "group": "FILTER/DIST",
+      "name": "LOW PASS FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "DI/FX BALANCE, RESONANCE",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "02",
+      "midi_pc": 1,
+      "group": "FILTER/DIST",
+      "name": "LOW PASS FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "RESONANCE",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "03",
+      "midi_pc": 2,
+      "group": "FILTER/DIST",
+      "name": "WAH FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "DI/FX BALANCE, LFO DEPTH",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "04",
+      "midi_pc": 3,
+      "group": "FILTER/DIST",
+      "name": "DIST+VOICE FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "DIST GAIN",
+      "comment": "Rub fast with beat"
+    },
+    {
+      "program_number": "05",
+      "midi_pc": 4,
+      "group": "FILTER/DIST",
+      "name": "DIST+L.P FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "DIST GAIN",
+      "comment": "Rub fast with beat"
+    },
+    {
+      "program_number": "06",
+      "midi_pc": 5,
+      "group": "FILTER/DIST",
+      "name": "DIST+L.P FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "RESONANCE",
+      "comment": "Good for voice (Mic)"
+    },
+    {
+      "program_number": "07",
+      "midi_pc": 6,
+      "group": "FILTER/DIST",
+      "name": "PAN+FILTER",
+      "x_axis": "PAN",
+      "y_axis": "FREQ",
+      "comment": "Rub (1.1 <-> 9.9)"
+    },
+    {
+      "program_number": "08",
+      "midi_pc": 7,
+      "group": "FILTER/DIST",
+      "name": "DIST+FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "FX BALANCE, DIST GAIN",
+      "comment": "Rub fast with beat"
+    },
+    {
+      "program_number": "09",
+      "midi_pc": 8,
+      "group": "FILTER/DIST",
+      "name": "ISOLATOR TYPE FILTER",
+      "x_axis": "FREQ",
+      "y_axis": "NO ASSIGN",
+      "comment": "For \"Bass Cut\""
+    },
+    {
+      "program_number": "10",
+      "midi_pc": 9,
+      "group": "FILTER/DIST",
+      "name": "DISTORTION",
+      "x_axis": "GAIN",
+      "y_axis": "LEVEL",
+      "comment": "For \"HOLD\" use"
+    },
+    {
+      "program_number": "11",
+      "midi_pc": 10,
+      "group": "MOD",
+      "name": "PHASER",
+      "x_axis": "FREQ (MANUAL)",
+      "y_axis": "DI/FX BALANCE, RESONANCE",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "12",
+      "midi_pc": 11,
+      "group": "MOD",
+      "name": "PHASER",
+      "x_axis": "LFO SPEED",
+      "y_axis": "FREQ (MANUAL)",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "13",
+      "midi_pc": 12,
+      "group": "MOD",
+      "name": "LFO WAH",
+      "x_axis": "LFO SPEED",
+      "y_axis": "FX BALANCE",
+      "comment": "Rub fast with beat"
+    },
+    {
+      "program_number": "14",
+      "midi_pc": 13,
+      "group": "MOD",
+      "name": "STEP PHASER",
+      "x_axis": "LFO SPEED",
+      "y_axis": "MOD STEP",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "15",
+      "midi_pc": 14,
+      "group": "MOD",
+      "name": "DIST+PHASER",
+      "x_axis": "LFO SPEED",
+      "y_axis": "DIST GAIN",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "16",
+      "midi_pc": 15,
+      "group": "MOD",
+      "name": "MANUAL FLANGER",
+      "x_axis": "DELAY TIME",
+      "y_axis": "RESONANCE",
+      "comment": "Rub very slowly (L <-> R)"
+    },
+    {
+      "program_number": "17",
+      "midi_pc": 16,
+      "group": "MOD",
+      "name": "MANUAL FLANGER",
+      "x_axis": "DELAY TIME",
+      "y_axis": "RESONANCE",
+      "comment": "Rub very slowly (L <-> R)"
+    },
+    {
+      "program_number": "18",
+      "midi_pc": 17,
+      "group": "MOD",
+      "name": "PITCH SHIFT",
+      "x_axis": "Lch PITCH",
+      "y_axis": "Rch PITCH",
+      "comment": "Rub"
+    },
+    {
+      "program_number": "19",
+      "midi_pc": 18,
+      "group": "MOD",
+      "name": "TREMOLO",
+      "x_axis": "LFO SPEED",
+      "y_axis": "LFO DEPTH",
+      "comment": "Rub"
+    },
+    {
+      "program_number": "20",
+      "midi_pc": 19,
+      "group": "MOD",
+      "name": "STEP PHASER",
+      "x_axis": "LFO SPEED",
+      "y_axis": "RESONANCE",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "21",
+      "midi_pc": 20,
+      "group": "DELAY",
+      "name": "TAPE ECHO",
+      "x_axis": "TIME",
+      "y_axis": "FX LEVEL, FEEDBACK",
+      "comment": "Rub (Bottom <-> Top)"
+    },
+    {
+      "program_number": "22",
+      "midi_pc": 21,
+      "group": "DELAY",
+      "name": "DELAY",
+      "x_axis": "TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap with snare drum"
+    },
+    {
+      "program_number": "23",
+      "midi_pc": 22,
+      "group": "DELAY",
+      "name": "DELAY",
+      "x_axis": "TIME",
+      "y_axis": "FX LEVEL, FEEDBACK",
+      "comment": "Rub"
+    },
+    {
+      "program_number": "24",
+      "midi_pc": 23,
+      "group": "DELAY",
+      "name": "STEREO TAPE ECHO",
+      "x_axis": "TIME",
+      "y_axis": "FREQ",
+      "comment": "Rub or tap"
+    },
+    {
+      "program_number": "25",
+      "midi_pc": 24,
+      "group": "DELAY",
+      "name": "MEDIUM DELAY",
+      "x_axis": "FEEDBACK",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub fast"
+    },
+    {
+      "program_number": "26",
+      "midi_pc": 25,
+      "group": "DELAY",
+      "name": "LONG DELAY",
+      "x_axis": "FEEDBACK",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub fast"
+    },
+    {
+      "program_number": "27",
+      "midi_pc": 26,
+      "group": "DELAY",
+      "name": "X DELAY",
+      "x_axis": "FEEDBACK",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub or tap"
+    },
+    {
+      "program_number": "28",
+      "midi_pc": 27,
+      "group": "DELAY",
+      "name": "TALK FILTER+DELAY",
+      "x_axis": "FILTER FREQ",
+      "y_axis": "DELAY LEVEL",
+      "comment": "Rub with beat"
+    },
+    {
+      "program_number": "29",
+      "midi_pc": 28,
+      "group": "DELAY",
+      "name": "DIST+FILTER+DELAY",
+      "x_axis": "FREQ",
+      "y_axis": "DELAY LEVEL",
+      "comment": "Rub with beat"
+    },
+    {
+      "program_number": "30",
+      "midi_pc": 29,
+      "group": "DELAY",
+      "name": "DELAY+FILTER FOR DUB",
+      "x_axis": "TIME",
+      "y_axis": "FREQ",
+      "comment": "Rub or tap"
+    },
+    {
+      "program_number": "31",
+      "midi_pc": 30,
+      "group": "REVERB",
+      "name": "REVERB (HALL)",
+      "x_axis": "LOW CUT",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap with snare drum"
+    },
+    {
+      "program_number": "32",
+      "midi_pc": 31,
+      "group": "REVERB",
+      "name": "GATE REVERB (HALL)",
+      "x_axis": "LOW CUT",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap with snare drum"
+    },
+    {
+      "program_number": "33",
+      "midi_pc": 32,
+      "group": "REVERB",
+      "name": "REVERB (PLATE)",
+      "x_axis": "LOW CUT",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap with snare drum"
+    },
+    {
+      "program_number": "34",
+      "midi_pc": 33,
+      "group": "REVERB",
+      "name": "GATE REVERB (ROOM)",
+      "x_axis": "LOW CUT",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap with snare drum"
+    },
+    {
+      "program_number": "35",
+      "midi_pc": 34,
+      "group": "REVERB",
+      "name": "DELAY+REVERB",
+      "x_axis": "DELAY LEVEL",
+      "y_axis": "REVERB LEVEL",
+      "comment": "For \"HOLD\" use"
+    },
+    {
+      "program_number": "36",
+      "midi_pc": 35,
+      "group": "REVERB",
+      "name": "DELAY+REVERB",
+      "x_axis": "DELAY TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "For \"HOLD\" use"
+    },
+    {
+      "program_number": "37",
+      "midi_pc": 36,
+      "group": "REVERB",
+      "name": "TALK FILTER+REVERB",
+      "x_axis": "FILTER FREQ",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub fast with beat"
+    },
+    {
+      "program_number": "38",
+      "midi_pc": 37,
+      "group": "REVERB",
+      "name": "DIST+FILTER+REVERB",
+      "x_axis": "FILTER FREQ",
+      "y_axis": "REV LEVEL+RESONANCE",
+      "comment": "Tap with snare drum"
+    },
+    {
+      "program_number": "39",
+      "midi_pc": 38,
+      "group": "REVERB",
+      "name": "REVERB+PAN",
+      "x_axis": "PAN",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub for panning"
+    },
+    {
+      "program_number": "40",
+      "midi_pc": 39,
+      "group": "REVERB",
+      "name": "REVERB",
+      "x_axis": "REVERB TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "For \"HOLD\" use"
+    },
+    {
+      "program_number": "41",
+      "midi_pc": 40,
+      "group": "SFX",
+      "name": "STEP MODULATION",
+      "x_axis": "MOD DEPTH",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "42",
+      "midi_pc": 41,
+      "group": "SFX",
+      "name": "RING MOD+FILTER",
+      "x_axis": "RING FREQ",
+      "y_axis": "FILTER FREQ",
+      "comment": "Tap at random"
+    },
+    {
+      "program_number": "43",
+      "midi_pc": 42,
+      "group": "SFX",
+      "name": "RING+TALK MOD",
+      "x_axis": "MOD SPEED",
+      "y_axis": "RING FREQ",
+      "comment": "As you like"
+    },
+    {
+      "program_number": "44",
+      "midi_pc": 43,
+      "group": "SFX",
+      "name": "SPECIAL ECHO",
+      "x_axis": "TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub at random"
+    },
+    {
+      "program_number": "45",
+      "midi_pc": 44,
+      "group": "SFX",
+      "name": "RING+DELAY",
+      "x_axis": "TIME",
+      "y_axis": "RING+DELAY BALANCE",
+      "comment": "Rub at random"
+    },
+    {
+      "program_number": "46",
+      "midi_pc": 45,
+      "group": "SFX",
+      "name": "DELAY+TREMOLO",
+      "x_axis": "TIME+LFO SPEED",
+      "y_axis": "DLY+TREM X-FADE",
+      "comment": "Rub in circle"
+    },
+    {
+      "program_number": "47",
+      "midi_pc": 46,
+      "group": "SFX",
+      "name": "3D PAN",
+      "x_axis": "PAN (L/R)",
+      "y_axis": "NEAR/FAR",
+      "comment": "Rub for panning"
+    },
+    {
+      "program_number": "48",
+      "midi_pc": 47,
+      "group": "SFX",
+      "name": "VIBRATE",
+      "x_axis": "SPEED+DEPTH",
+      "y_axis": "FX BALANCE",
+      "comment": "Rub (Bottom <-> Top)"
+    },
+    {
+      "program_number": "49",
+      "midi_pc": 48,
+      "group": "SFX",
+      "name": "STEP FLANGER",
+      "x_axis": "FREQ (MANUAL)",
+      "y_axis": "FEEDBACK",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "50",
+      "midi_pc": 49,
+      "group": "SFX",
+      "name": "STEP PHASER",
+      "x_axis": "LFO SPEED",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub slowly"
+    },
+    {
+      "program_number": "51",
+      "midi_pc": 50,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY1",
+      "x_axis": "LOOP TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap for playback"
+    },
+    {
+      "program_number": "52",
+      "midi_pc": 51,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY2",
+      "x_axis": "FORWARD/REVERSE",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub like scratch"
+    },
+    {
+      "program_number": "53",
+      "midi_pc": 52,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY3",
+      "x_axis": "TIME STRETCH",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub for \"TIME STRETCH\""
+    },
+    {
+      "program_number": "54",
+      "midi_pc": 53,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY1 (*AUTO REC)",
+      "x_axis": "LOOP TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap for playback"
+    },
+    {
+      "program_number": "55",
+      "midi_pc": 54,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY2 (*AUTO REC)",
+      "x_axis": "FORWARD/REVERSE",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub like scratch"
+    },
+    {
+      "program_number": "56",
+      "midi_pc": 55,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY3 (*AUTO REC)",
+      "x_axis": "TIME STRETCH",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub for \"TIME STRETCH\""
+    },
+    {
+      "program_number": "57",
+      "midi_pc": 56,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY1 (DIRECT MIX TYPE)",
+      "x_axis": "LOOP TIME",
+      "y_axis": "FX LEVEL",
+      "comment": "Tap for playback"
+    },
+    {
+      "program_number": "58",
+      "midi_pc": 57,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY2 (DIRECT MIX TYPE)",
+      "x_axis": "FORWARD/REVERSE",
+      "y_axis": "FX LEVEL",
+      "comment": "Rub like scratch"
+    },
+    {
+      "program_number": "59",
+      "midi_pc": 58,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY1+PAN",
+      "x_axis": "PAN",
+      "y_axis": "LOOP TIME",
+      "comment": "Tap (L <-> R)"
+    },
+    {
+      "program_number": "60",
+      "midi_pc": 59,
+      "group": "SAMPLE/PLAY",
+      "name": "SAMPLE/PLAY2+PAN",
+      "x_axis": "PAN",
+      "y_axis": "FORWARD/REVERSE",
+      "comment": "Tap (L <-> R)"
+    }
+  ]
+}

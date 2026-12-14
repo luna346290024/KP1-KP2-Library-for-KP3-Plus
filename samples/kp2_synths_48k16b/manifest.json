@@ -1,0 +1,151 @@
+{
+  "format": "48kHz 16-bit Stereo Linear PCM WAV (KP3+ native SD card format)",
+  "target_sd_root": "Copy 00.wav..15.wav to KP3+ SD card root directory (<=32GB SDHC)",
+  "note": "KP2 #82 Voice OSC is now directly covered by KP3+ Syn.4 LoFi Synth (X=Pitch, Y=1st & 2nd Formant); 15.wav is retained as an optional vocal-formant loop.",
+  "samples": [
+    {
+      "file": "00.wav",
+      "kp2_program": "KP2-66",
+      "name": "Octave Bass Synth (120 BPM C2/C3)",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "01.wav",
+      "kp2_program": "KP2-67",
+      "name": "5th Dimension Synth (120 BPM)",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "02.wav",
+      "kp2_program": "KP2-68",
+      "name": "Hard Sync Synth Sweep",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "03.wav",
+      "kp2_program": "KP2-69",
+      "name": "Bleep Synth (120 BPM)",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "04.wav",
+      "kp2_program": "KP2-70",
+      "name": "Laser Sword",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 1.0
+    },
+    {
+      "file": "05.wav",
+      "kp2_program": "KP2-71",
+      "name": "Sci-Fi FM Warble",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "06.wav",
+      "kp2_program": "KP2-72",
+      "name": "Ambient Pad",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "07.wav",
+      "kp2_program": "KP2-73",
+      "name": "Cosmic Drone",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "08.wav",
+      "kp2_program": "KP2-74",
+      "name": "Drop Divebomb",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "09.wav",
+      "kp2_program": "KP2-75",
+      "name": "Electric Bird",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "10.wav",
+      "kp2_program": "KP2-76",
+      "name": "Spacy Shimmer",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "11.wav",
+      "kp2_program": "KP2-77",
+      "name": "Horror Cluster",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "12.wav",
+      "kp2_program": "KP2-78",
+      "name": "Twilight Am9 Pad",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "13.wav",
+      "kp2_program": "KP2-80",
+      "name": "Saw OSC (C3)",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "14.wav",
+      "kp2_program": "KP2-81",
+      "name": "Sine OSC (C4)",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    },
+    {
+      "file": "15.wav",
+      "kp2_program": "KP2-82",
+      "name": "Voice OSC Formant (C3)",
+      "sr": 48000,
+      "bits": 16,
+      "channels": 2,
+      "duration_sec": 2.0
+    }
+  ]
+}

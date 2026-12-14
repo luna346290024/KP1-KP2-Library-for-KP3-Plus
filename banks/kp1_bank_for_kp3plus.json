@@ -1,0 +1,3051 @@
+{
+  "schema_version": "2.0.0",
+  "bank_name": "KP1 Legacy Bank for KP3+",
+  "source_device": "Korg Kaoss Pad 1 (KP1)",
+  "target_device": "Korg Kaoss Pad KP3+",
+  "stats": {
+    "total": 60,
+    "tiers": {
+      "EXACT": 29,
+      "CLOSE": 24,
+      "APPROX": 7,
+      "SAMPLE_WORKAROUND": 0
+    },
+    "axis_swaps": 7,
+    "y_to_cc94_remaps": 8
+  },
+  "presets": [
+    {
+      "id": "kp1_01",
+      "source": {
+        "unit": "KP1",
+        "program_number": "01",
+        "midi_pc": 0,
+        "group": "FILTER/DIST",
+        "name": "LOW PASS FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "DI/FX BALANCE, RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 1,
+        "code": "FLt.2",
+        "short_name": "LPF",
+        "full_name": "Low Pass Filter",
+        "category": "Filter",
+        "x_axis": "Cutoff Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 1
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 100,
+        "fx_release_default": 64,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Direct LPF match. Use KP3+ FX DEPTH knob for DI/FX balance since Y is Resonance."
+    },
+    {
+      "id": "kp1_02",
+      "source": {
+        "unit": "KP1",
+        "program_number": "02",
+        "midi_pc": 1,
+        "group": "FILTER/DIST",
+        "name": "LOW PASS FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 1,
+        "code": "FLt.2",
+        "short_name": "LPF",
+        "full_name": "Low Pass Filter",
+        "category": "Filter",
+        "x_axis": "Cutoff Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 1
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 64,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "1:1 match on X=Cutoff, Y=Resonance."
+    },
+    {
+      "id": "kp1_03",
+      "source": {
+        "unit": "KP1",
+        "program_number": "03",
+        "midi_pc": 2,
+        "group": "FILTER/DIST",
+        "name": "WAH FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "DI/FX BALANCE, LFO DEPTH"
+      },
+      "kp3plus_target": {
+        "index": 3,
+        "code": "FLt.4",
+        "short_name": "BPF",
+        "full_name": "Band Pass Filter",
+        "category": "Filter",
+        "x_axis": "Cutoff Frequency",
+        "y_axis": "Mix Balance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 3
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 110,
+        "fx_release_default": 64,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Band Pass Filter provides resonant wah sweep; for LFO wah use LFO.4 (LFO BPF+)."
+    },
+    {
+      "id": "kp1_04",
+      "source": {
+        "unit": "KP1",
+        "program_number": "04",
+        "midi_pc": 3,
+        "group": "FILTER/DIST",
+        "name": "DIST+VOICE FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "DIST GAIN"
+      },
+      "kp3plus_target": {
+        "index": 27,
+        "code": "Mod.6",
+        "short_name": "TalkFilter",
+        "full_name": "Talk Filter",
+        "category": "Modulation",
+        "x_axis": "1st Formant",
+        "y_axis": "2nd Formant",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 27
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 96,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Talk Filter (Mod.6) or FL.12 Vowel Filter; KP3+ lacks combined Dist+Voice gain on Y, increase input trim slightly."
+    },
+    {
+      "id": "kp1_05",
+      "source": {
+        "unit": "KP1",
+        "program_number": "05",
+        "midi_pc": 4,
+        "group": "FILTER/DIST",
+        "name": "DIST+L.P FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "DIST GAIN"
+      },
+      "kp3plus_target": {
+        "index": 34,
+        "code": "Md.13",
+        "short_name": "FuzzDist",
+        "full_name": "Fuzz Distortion",
+        "category": "Modulation",
+        "x_axis": "Low Boost - Low Cut",
+        "y_axis": "Distortion",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 34
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": true,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 120,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 96,
+        "input_gain_note": null
+      },
+      "alternative_target": {
+        "kp3p_code": "FL.19",
+        "kp3p_name": "Isolator & Distortion",
+        "midi": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 18
+        }
+      },
+      "sample_asset": null,
+      "recreation_notes": "KP3+ Md.13 X is Low Boost -> Low Cut (brighter to the right); invert X if matching classic LPF sweep direction, or use FL.19 Iso&Dist as alternative. | Fuzz Distortion (Md.13) shapes tone/drive; alternatively FL.19 Isolator & Distortion for filter+dist."
+    },
+    {
+      "id": "kp1_06",
+      "source": {
+        "unit": "KP1",
+        "program_number": "06",
+        "midi_pc": 5,
+        "group": "FILTER/DIST",
+        "name": "DIST+L.P FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 18,
+        "code": "FL.19",
+        "short_name": "Iso&Dist",
+        "full_name": "Isolator & Distortion",
+        "category": "Filter",
+        "x_axis": "Low - Mid - Hi",
+        "y_axis": "Distortion",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 18
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 120,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Isolator & Distortion combines frequency filtering with distortion; set Mic Trim hotter for KP1 grit."
+    },
+    {
+      "id": "kp1_07",
+      "source": {
+        "unit": "KP1",
+        "program_number": "07",
+        "midi_pc": 6,
+        "group": "FILTER/DIST",
+        "name": "PAN+FILTER",
+        "x_axis": "PAN",
+        "y_axis": "FREQ"
+      },
+      "kp3plus_target": {
+        "index": 0,
+        "code": "FLt.1",
+        "short_name": "MorphFilt",
+        "full_name": "Morphing Filter",
+        "category": "Filter",
+        "x_axis": "Cutoff Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 0
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 64,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Swap X/Y: KP1 Y (Filter Freq) -> KP3+ X (Morphing Filter Cutoff). KP3+ FLt.1 lacks stereo pan; use host pan or external panner if stereo movement is critical. | KP3+ has no manual X=Pan + Y=Filter combo; FLt.1 Morphing Filter or LF.20 Auto Pan are closest."
+    },
+    {
+      "id": "kp1_08",
+      "source": {
+        "unit": "KP1",
+        "program_number": "08",
+        "midi_pc": 7,
+        "group": "FILTER/DIST",
+        "name": "DIST+FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "FX BALANCE, DIST GAIN"
+      },
+      "kp3plus_target": {
+        "index": 18,
+        "code": "FL.19",
+        "short_name": "Iso&Dist",
+        "full_name": "Isolator & Distortion",
+        "category": "Filter",
+        "x_axis": "Low - Mid - Hi",
+        "y_axis": "Distortion",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 18
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 115,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 90,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Isolator & Distortion; control dry/wet with FX DEPTH knob."
+    },
+    {
+      "id": "kp1_09",
+      "source": {
+        "unit": "KP1",
+        "program_number": "09",
+        "midi_pc": 8,
+        "group": "FILTER/DIST",
+        "name": "ISOLATOR TYPE FILTER",
+        "x_axis": "FREQ",
+        "y_axis": "NO ASSIGN"
+      },
+      "kp3plus_target": {
+        "index": 17,
+        "code": "FL.18",
+        "short_name": "Isolator",
+        "full_name": "Isolator",
+        "category": "Filter",
+        "x_axis": "Low - Mid - Hi",
+        "y_axis": "Level & Drive",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 17
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 0,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 96,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Isolator (FL.18) covers bass/mid/hi cut; hold right side for Bass Cut."
+    },
+    {
+      "id": "kp1_10",
+      "source": {
+        "unit": "KP1",
+        "program_number": "10",
+        "midi_pc": 9,
+        "group": "FILTER/DIST",
+        "name": "DISTORTION",
+        "x_axis": "GAIN",
+        "y_axis": "LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 34,
+        "code": "Md.13",
+        "short_name": "FuzzDist",
+        "full_name": "Fuzz Distortion",
+        "category": "Modulation",
+        "x_axis": "Low Boost - Low Cut",
+        "y_axis": "Distortion",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 34
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": 64,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 80,
+        "suggested_hold_y": 96,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Swap X/Y: KP1 X (Distortion Gain) -> KP3+ Y (Distortion), KP1 Y (Output Level) -> KP3+ CC#94 FX Depth. Hold KP3+ X near 64 for neutral tone. | Fuzz Distortion; engage HOLD on KP3+ for static overdrive."
+    },
+    {
+      "id": "kp1_11",
+      "source": {
+        "unit": "KP1",
+        "program_number": "11",
+        "midi_pc": 10,
+        "group": "MOD",
+        "name": "PHASER",
+        "x_axis": "FREQ (MANUAL)",
+        "y_axis": "DI/FX BALANCE, RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 26,
+        "code": "Mod.5",
+        "short_name": "ManuPhaser",
+        "full_name": "Manual Phaser",
+        "category": "Modulation",
+        "x_axis": "Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 26
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 110,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Manual Phaser (Mod.5) matches manual sweep on X and resonance on Y."
+    },
+    {
+      "id": "kp1_12",
+      "source": {
+        "unit": "KP1",
+        "program_number": "12",
+        "midi_pc": 11,
+        "group": "MOD",
+        "name": "PHASER",
+        "x_axis": "LFO SPEED",
+        "y_axis": "FREQ (MANUAL)"
+      },
+      "kp3plus_target": {
+        "index": 55,
+        "code": "LF.16",
+        "short_name": "Phaser",
+        "full_name": "Phaser",
+        "category": "LFO",
+        "x_axis": "LFO Speed",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 55
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Phaser (LF.16) provides LFO-driven phasing; depth/resonance on Y."
+    },
+    {
+      "id": "kp1_13",
+      "source": {
+        "unit": "KP1",
+        "program_number": "13",
+        "midi_pc": 12,
+        "group": "MOD",
+        "name": "LFO WAH",
+        "x_axis": "LFO SPEED",
+        "y_axis": "FX BALANCE"
+      },
+      "kp3plus_target": {
+        "index": 43,
+        "code": "LFO.4",
+        "short_name": "LFO BPF+",
+        "full_name": "LFO BPF+",
+        "category": "LFO",
+        "x_axis": "LFO Speed",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 43
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 115,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "LFO BPF+ (LFO.4) reproduces rhythmic auto-wah synced to BPM."
+    },
+    {
+      "id": "kp1_14",
+      "source": {
+        "unit": "KP1",
+        "program_number": "14",
+        "midi_pc": 13,
+        "group": "MOD",
+        "name": "STEP PHASER",
+        "x_axis": "LFO SPEED",
+        "y_axis": "MOD STEP"
+      },
+      "kp3plus_target": {
+        "index": 58,
+        "code": "LF.19",
+        "short_name": "StepPhaser",
+        "full_name": "Step Phaser",
+        "category": "LFO",
+        "x_axis": "Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 58
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Step Phaser (LF.19) directly preserves KP1's stepped modulation character."
+    },
+    {
+      "id": "kp1_15",
+      "source": {
+        "unit": "KP1",
+        "program_number": "15",
+        "midi_pc": 14,
+        "group": "MOD",
+        "name": "DIST+PHASER",
+        "x_axis": "LFO SPEED",
+        "y_axis": "DIST GAIN"
+      },
+      "kp3plus_target": {
+        "index": 55,
+        "code": "LF.16",
+        "short_name": "Phaser",
+        "full_name": "Phaser",
+        "category": "LFO",
+        "x_axis": "LFO Speed",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 55
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 100,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "KP3+ has no Dist+Phaser combo; use LF.16 Phaser with high input gain or Mod.3 Jet+ for aggressive sweep."
+    },
+    {
+      "id": "kp1_16",
+      "source": {
+        "unit": "KP1",
+        "program_number": "16",
+        "midi_pc": 15,
+        "group": "MOD",
+        "name": "MANUAL FLANGER",
+        "x_axis": "DELAY TIME",
+        "y_axis": "RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 25,
+        "code": "Mod.4",
+        "short_name": "JET-",
+        "full_name": "Jet -",
+        "category": "Modulation",
+        "x_axis": "Delay Time",
+        "y_axis": "Feedback",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 25
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Jet (Mod.4) is KP3+'s manual flanger sweep."
+    },
+    {
+      "id": "kp1_17",
+      "source": {
+        "unit": "KP1",
+        "program_number": "17",
+        "midi_pc": 16,
+        "group": "MOD",
+        "name": "MANUAL FLANGER",
+        "x_axis": "DELAY TIME",
+        "y_axis": "RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 24,
+        "code": "Mod.3",
+        "short_name": "JET+",
+        "full_name": "Jet +",
+        "category": "Modulation",
+        "x_axis": "Delay Time",
+        "y_axis": "Feedback",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 24
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 96,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Jet+ (Mod.3) provides deeper/more resonant manual flanging for the second KP1 variant."
+    },
+    {
+      "id": "kp1_18",
+      "source": {
+        "unit": "KP1",
+        "program_number": "18",
+        "midi_pc": 17,
+        "group": "MOD",
+        "name": "PITCH SHIFT",
+        "x_axis": "Lch PITCH",
+        "y_axis": "Rch PITCH"
+      },
+      "kp3plus_target": {
+        "index": 37,
+        "code": "Md.16",
+        "short_name": "PitchShift",
+        "full_name": "Pitch Shifter & HPF",
+        "category": "Modulation",
+        "x_axis": "Pitch Shift",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 37
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": {
+        "kp3p_code": "Md.17",
+        "kp3p_name": "Mid Pitch Shifter",
+        "midi": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 38
+        }
+      },
+      "sample_asset": null,
+      "recreation_notes": "KP3+ has no independent L/R dual pitch shifter. Md.16 PitchShift gives full-band pitch on X (clamp Y=0 to keep HPF open); Md.17 MidPitch gives X=Pitch, Y=Mix Balance on mid-band. | KP3+ Pitch Shifter & HPF (Md.16) shifts stereo together (X=Pitch, Y=HPF); no independent L/R dual pitch."
+    },
+    {
+      "id": "kp1_19",
+      "source": {
+        "unit": "KP1",
+        "program_number": "19",
+        "midi_pc": 18,
+        "group": "MOD",
+        "name": "TREMOLO",
+        "x_axis": "LFO SPEED",
+        "y_axis": "LFO DEPTH"
+      },
+      "kp3plus_target": {
+        "index": 61,
+        "code": "LF.22",
+        "short_name": "Slicer",
+        "full_name": "Slicer",
+        "category": "LFO",
+        "x_axis": "LFO Speed",
+        "y_axis": "LFO Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 61
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 110,
+        "fx_release_default": 0,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Slicer (LF.22) or LF.20 Auto Pan approximates tremolo; lower FX DEPTH to soften hard slicer gate."
+    },
+    {
+      "id": "kp1_20",
+      "source": {
+        "unit": "KP1",
+        "program_number": "20",
+        "midi_pc": 19,
+        "group": "MOD",
+        "name": "STEP PHASER",
+        "x_axis": "LFO SPEED",
+        "y_axis": "RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 58,
+        "code": "LF.19",
+        "short_name": "StepPhaser",
+        "full_name": "Step Phaser",
+        "category": "LFO",
+        "x_axis": "Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 58
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 96,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Step Phaser (LF.19) directly matches LFO speed + resonance."
+    },
+    {
+      "id": "kp1_21",
+      "source": {
+        "unit": "KP1",
+        "program_number": "21",
+        "midi_pc": 20,
+        "group": "DELAY",
+        "name": "TAPE ECHO",
+        "x_axis": "TIME",
+        "y_axis": "FX LEVEL, FEEDBACK"
+      },
+      "kp3plus_target": {
+        "index": 72,
+        "code": "dLY.6",
+        "short_name": "TapeEcho",
+        "full_name": "Tape Echo",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 72
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Tape Echo (dLY.6) is a direct lineage carryover."
+    },
+    {
+      "id": "kp1_22",
+      "source": {
+        "unit": "KP1",
+        "program_number": "22",
+        "midi_pc": 21,
+        "group": "DELAY",
+        "name": "DELAY",
+        "x_axis": "TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 71,
+        "code": "dLY.5",
+        "short_name": "One Delay",
+        "full_name": "One Delay",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "HPF Cutoff",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 71
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 0,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": {
+        "kp3p_code": "dLY.1",
+        "kp3p_name": "Delay",
+        "midi": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 67
+        }
+      },
+      "sample_asset": null,
+      "recreation_notes": "KP3+ dLY.5 One Delay has Y=HPF Cutoff (not FX Level!). Route KP1 Y -> CC#94 FX Depth and clamp KP3+ Pad Y=0 to avoid high-passing the repeat; or use dLY.1 Delay for native Y=Delay Depth. | One Delay (dLY.5) or dLY.1 Delay; ideal for snare taps."
+    },
+    {
+      "id": "kp1_23",
+      "source": {
+        "unit": "KP1",
+        "program_number": "23",
+        "midi_pc": 22,
+        "group": "DELAY",
+        "name": "DELAY",
+        "x_axis": "TIME",
+        "y_axis": "FX LEVEL, FEEDBACK"
+      },
+      "kp3plus_target": {
+        "index": 67,
+        "code": "dLY.1",
+        "short_name": "Delay",
+        "full_name": "Delay",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 67
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Delay (dLY.1) controls time on X and feedback on Y."
+    },
+    {
+      "id": "kp1_24",
+      "source": {
+        "unit": "KP1",
+        "program_number": "24",
+        "midi_pc": 23,
+        "group": "DELAY",
+        "name": "STEREO TAPE ECHO",
+        "x_axis": "TIME",
+        "y_axis": "FREQ"
+      },
+      "kp3plus_target": {
+        "index": 72,
+        "code": "dLY.6",
+        "short_name": "TapeEcho",
+        "full_name": "Tape Echo",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 72
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 72,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Tape Echo (dLY.6) or dL.10 Low Cut Delay for filtered tape repeats."
+    },
+    {
+      "id": "kp1_25",
+      "source": {
+        "unit": "KP1",
+        "program_number": "25",
+        "midi_pc": 24,
+        "group": "DELAY",
+        "name": "MEDIUM DELAY",
+        "x_axis": "FEEDBACK",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 75,
+        "code": "dLY.9",
+        "short_name": "SmoothDly",
+        "full_name": "Smooth Delay",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 75
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 72,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Smooth Delay (dLY.9); note KP3+ maps X=Time, Y=Feedback (KP1 had X=Feedback)."
+    },
+    {
+      "id": "kp1_26",
+      "source": {
+        "unit": "KP1",
+        "program_number": "26",
+        "midi_pc": 25,
+        "group": "DELAY",
+        "name": "LONG DELAY",
+        "x_axis": "FEEDBACK",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 74,
+        "code": "dLY.8",
+        "short_name": "FdbckEcho",
+        "full_name": "Feedback Echo",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 74
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 96,
+        "suggested_hold_y": 88,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Feedback Echo (dLY.8) for long dubby tails."
+    },
+    {
+      "id": "kp1_27",
+      "source": {
+        "unit": "KP1",
+        "program_number": "27",
+        "midi_pc": 26,
+        "group": "DELAY",
+        "name": "X DELAY",
+        "x_axis": "FEEDBACK",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 77,
+        "code": "dL.11",
+        "short_name": "PingPongDl",
+        "full_name": "Ping Pong Delay",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 77
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Ping Pong Delay (dL.11) reproduces stereo cross-feedback delay."
+    },
+    {
+      "id": "kp1_28",
+      "source": {
+        "unit": "KP1",
+        "program_number": "28",
+        "midi_pc": 27,
+        "group": "DELAY",
+        "name": "TALK FILTER+DELAY",
+        "x_axis": "FILTER FREQ",
+        "y_axis": "DELAY LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 7,
+        "code": "FLt.8",
+        "short_name": "BPF+&Delay",
+        "full_name": "BPF+ & Delay",
+        "category": "Filter",
+        "x_axis": "Delay Time",
+        "y_axis": "BPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 7
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "CRITICAL AXIS SWAP: KP3+ FLt.8 BPF+&Delay maps X=Delay Time, Y=BPF Cutoff & Resonance. Route KP1 X (Filter Freq) -> KP3+ Y, and KP1 Y (Delay Level) -> CC#94 FX Depth (fix KP3+ X to desired rhythmic delay time). | BPF+ & Delay (FLt.8) approximates formant/bandpass + delay."
+    },
+    {
+      "id": "kp1_29",
+      "source": {
+        "unit": "KP1",
+        "program_number": "29",
+        "midi_pc": 28,
+        "group": "DELAY",
+        "name": "DIST+FILTER+DELAY",
+        "x_axis": "FREQ",
+        "y_axis": "DELAY LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 19,
+        "code": "FL.20",
+        "short_name": "Iso&Delay",
+        "full_name": "Isolator & Delay",
+        "category": "Filter",
+        "x_axis": "Low - Mid - Hi",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 19
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": "Drive KP3+ INPUT VOLUME slightly hot (+3 dB) for analog-style saturation before FL.20 Isolator & Delay."
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Isolator & Delay (FL.20) or FLt.6 LPF & Delay; drive input slightly for distortion."
+    },
+    {
+      "id": "kp1_30",
+      "source": {
+        "unit": "KP1",
+        "program_number": "30",
+        "midi_pc": 29,
+        "group": "DELAY",
+        "name": "DELAY+FILTER FOR DUB",
+        "x_axis": "TIME",
+        "y_axis": "FREQ"
+      },
+      "kp3plus_target": {
+        "index": 73,
+        "code": "dLY.7",
+        "short_name": "DubEcho",
+        "full_name": "Dub Echo",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Tone",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 73
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Dub Echo (dLY.7) is specifically designed for filtered dub delay."
+    },
+    {
+      "id": "kp1_31",
+      "source": {
+        "unit": "KP1",
+        "program_number": "31",
+        "midi_pc": 30,
+        "group": "REVERB",
+        "name": "REVERB (HALL)",
+        "x_axis": "LOW CUT",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 87,
+        "code": "rEV.4",
+        "short_name": "Reverb",
+        "full_name": "Reverb",
+        "category": "Reverb",
+        "x_axis": "Reverb Time",
+        "y_axis": "Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 87
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Reverb (rEV.4) matches hall reverb; X=Time/Tone, Y=Depth."
+    },
+    {
+      "id": "kp1_32",
+      "source": {
+        "unit": "KP1",
+        "program_number": "32",
+        "midi_pc": 31,
+        "group": "REVERB",
+        "name": "GATE REVERB (HALL)",
+        "x_axis": "LOW CUT",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 90,
+        "code": "rEV.7",
+        "short_name": "GateReverb",
+        "full_name": "Gate Reverb",
+        "category": "Reverb",
+        "x_axis": "Gate Time",
+        "y_axis": "Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 90
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 88,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Gate Reverb (rEV.7) direct match."
+    },
+    {
+      "id": "kp1_33",
+      "source": {
+        "unit": "KP1",
+        "program_number": "33",
+        "midi_pc": 32,
+        "group": "REVERB",
+        "name": "REVERB (PLATE)",
+        "x_axis": "LOW CUT",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 88,
+        "code": "rEV.5",
+        "short_name": "Reverb2",
+        "full_name": "Reverb 2",
+        "category": "Reverb",
+        "x_axis": "Reverb Time",
+        "y_axis": "Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 88
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Reverb 2 (rEV.5) provides brighter plate/room character."
+    },
+    {
+      "id": "kp1_34",
+      "source": {
+        "unit": "KP1",
+        "program_number": "34",
+        "midi_pc": 33,
+        "group": "REVERB",
+        "name": "GATE REVERB (ROOM)",
+        "x_axis": "LOW CUT",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 90,
+        "code": "rEV.7",
+        "short_name": "GateReverb",
+        "full_name": "Gate Reverb",
+        "category": "Reverb",
+        "x_axis": "Gate Time",
+        "y_axis": "Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 90
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 120,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 40,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Gate Reverb (rEV.7) with shorter X position for tighter room gate."
+    },
+    {
+      "id": "kp1_35",
+      "source": {
+        "unit": "KP1",
+        "program_number": "35",
+        "midi_pc": 34,
+        "group": "REVERB",
+        "name": "DELAY+REVERB",
+        "x_axis": "DELAY LEVEL",
+        "y_axis": "REVERB LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 83,
+        "code": "dL.17",
+        "short_name": "Delay&Rvb",
+        "full_name": "Delay & Reverb",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth, Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 83
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "KP3+ dL.17 Delay&Rvb maps X=Delay Time, Y=combined Delay+Reverb Depth (cannot balance Delay vs Reverb independently on X/Y like KP1 #35). | Delay & Reverb (dL.17); engage HOLD for ambient wash."
+    },
+    {
+      "id": "kp1_36",
+      "source": {
+        "unit": "KP1",
+        "program_number": "36",
+        "midi_pc": 35,
+        "group": "REVERB",
+        "name": "DELAY+REVERB",
+        "x_axis": "DELAY TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 83,
+        "code": "dL.17",
+        "short_name": "Delay&Rvb",
+        "full_name": "Delay & Reverb",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Delay Depth, Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 83
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 80,
+        "suggested_hold_y": 72,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Delay & Reverb (dL.17) direct match."
+    },
+    {
+      "id": "kp1_37",
+      "source": {
+        "unit": "KP1",
+        "program_number": "37",
+        "midi_pc": 36,
+        "group": "REVERB",
+        "name": "TALK FILTER+REVERB",
+        "x_axis": "FILTER FREQ",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 10,
+        "code": "FL.11",
+        "short_name": "BPF+&Rvb",
+        "full_name": "BPF+&Reverb",
+        "category": "Filter",
+        "x_axis": "Reverb Depth",
+        "y_axis": "BPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 10
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "EXACT AXIS SWAP: KP3+ FL.11 BPF+&Reverb maps X=Reverb Depth, Y=BPF Cutoff & Resonance. Swapping X/Y restores 1:1 KP1 X=Filter Freq and Y=Reverb Level. | BPF+ & Reverb (FL.11) matches resonant vocal-band filter into reverb."
+    },
+    {
+      "id": "kp1_38",
+      "source": {
+        "unit": "KP1",
+        "program_number": "38",
+        "midi_pc": 37,
+        "group": "REVERB",
+        "name": "DIST+FILTER+REVERB",
+        "x_axis": "FILTER FREQ",
+        "y_axis": "REV LEVEL+RESONANCE"
+      },
+      "kp3plus_target": {
+        "index": 8,
+        "code": "FLt.9",
+        "short_name": "LPF&Reverb",
+        "full_name": "LPF & Reverb",
+        "category": "Filter",
+        "x_axis": "Reverb Depth",
+        "y_axis": "LPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 8
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 96,
+        "input_gain_note": "Drive input slightly hot for distortion grit."
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "EXACT AXIS SWAP: KP3+ FLt.9 LPF&Reverb maps X=Reverb Depth, Y=LPF Cutoff & Resonance. Swap X/Y so KP1 X=Filter Freq drives KP3+ Y and KP1 Y=Reverb Level drives KP3+ X. | LPF & Reverb (FLt.9); boost input gain for saturation."
+    },
+    {
+      "id": "kp1_39",
+      "source": {
+        "unit": "KP1",
+        "program_number": "39",
+        "midi_pc": 38,
+        "group": "REVERB",
+        "name": "REVERB+PAN",
+        "x_axis": "PAN",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 84,
+        "code": "rEV.1",
+        "short_name": "PumpReverb",
+        "full_name": "Pump Reverb",
+        "category": "Reverb",
+        "x_axis": "Reverb Time",
+        "y_axis": "Pump Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 84
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "KP3+ has no manual Pan+Reverb; Pump Reverb (rEV.1) or rEV.4 provides dynamic spatial wash."
+    },
+    {
+      "id": "kp1_40",
+      "source": {
+        "unit": "KP1",
+        "program_number": "40",
+        "midi_pc": 39,
+        "group": "REVERB",
+        "name": "REVERB",
+        "x_axis": "REVERB TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 87,
+        "code": "rEV.4",
+        "short_name": "Reverb",
+        "full_name": "Reverb",
+        "category": "Reverb",
+        "x_axis": "Reverb Time",
+        "y_axis": "Reverb Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 87
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 80,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": {
+        "kp3p_code": "rEV.2",
+        "kp3p_name": "Freeze Reverb",
+        "midi": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 85
+        }
+      },
+      "sample_asset": null,
+      "recreation_notes": "Upgraded from rEV.2 to rEV.4 Reverb: KP3+ rEV.4 natively maps X=Reverb Time, Y=Reverb Depth — 1:1 exact match to KP1 #40 (X=Reverb Time, Y=FX Level). | Freeze Reverb (rEV.2) or rEV.4 Reverb; HOLD locks lush tail."
+    },
+    {
+      "id": "kp1_41",
+      "source": {
+        "unit": "KP1",
+        "program_number": "41",
+        "midi_pc": 40,
+        "group": "SFX",
+        "name": "STEP MODULATION",
+        "x_axis": "MOD DEPTH",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 35,
+        "code": "Md.14",
+        "short_name": "BrokenMod",
+        "full_name": "Broken Modulation",
+        "category": "Modulation",
+        "x_axis": "Frequency",
+        "y_axis": "Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 35
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Broken Modulation (Md.14) or LFO.7 Random LFO LPF reproduces stepped/glitchy modulation."
+    },
+    {
+      "id": "kp1_42",
+      "source": {
+        "unit": "KP1",
+        "program_number": "42",
+        "midi_pc": 41,
+        "group": "SFX",
+        "name": "RING MOD+FILTER",
+        "x_axis": "RING FREQ",
+        "y_axis": "FILTER FREQ"
+      },
+      "kp3plus_target": {
+        "index": 36,
+        "code": "Md.15",
+        "short_name": "RingMod&HP",
+        "full_name": "Ring Mod & HPF",
+        "category": "Modulation",
+        "x_axis": "Ring Mod Frequency",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 36
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Ring Mod & HPF (Md.15) is a direct X=Ring Freq, Y=Filter Freq match."
+    },
+    {
+      "id": "kp1_43",
+      "source": {
+        "unit": "KP1",
+        "program_number": "43",
+        "midi_pc": 42,
+        "group": "SFX",
+        "name": "RING+TALK MOD",
+        "x_axis": "MOD SPEED",
+        "y_axis": "RING FREQ"
+      },
+      "kp3plus_target": {
+        "index": 28,
+        "code": "Mod.7",
+        "short_name": "DigiTalk",
+        "full_name": "Digi Talk",
+        "category": "Modulation",
+        "x_axis": "1st Formant",
+        "y_axis": "2nd Formant",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 28
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Digi Talk (Mod.7) combines robotic formant modulation with digital ring/aliasing."
+    },
+    {
+      "id": "kp1_44",
+      "source": {
+        "unit": "KP1",
+        "program_number": "44",
+        "midi_pc": 43,
+        "group": "SFX",
+        "name": "SPECIAL ECHO",
+        "x_axis": "TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 70,
+        "code": "dLY.4",
+        "short_name": "Lofi Echo",
+        "full_name": "LoFi Echo Break",
+        "category": "Delay",
+        "x_axis": "Delay Time",
+        "y_axis": "Decimator Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 70
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "LoFi Echo Break (dLY.4) or dLY.3 Reverse Echo Break captures KP1's pitched/warped echo."
+    },
+    {
+      "id": "kp1_45",
+      "source": {
+        "unit": "KP1",
+        "program_number": "45",
+        "midi_pc": 44,
+        "group": "SFX",
+        "name": "RING+DELAY",
+        "x_axis": "TIME",
+        "y_axis": "RING+DELAY BALANCE"
+      },
+      "kp3plus_target": {
+        "index": 39,
+        "code": "Md.18",
+        "short_name": "Pitch&Dly",
+        "full_name": "Pitch Shifter & Delay",
+        "category": "Modulation",
+        "x_axis": "Pitch Shift",
+        "y_axis": "Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 39
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Pitch Shifter & Delay (Md.18) is the closest pitched-mod + delay combo on KP3+."
+    },
+    {
+      "id": "kp1_46",
+      "source": {
+        "unit": "KP1",
+        "program_number": "46",
+        "midi_pc": 45,
+        "group": "SFX",
+        "name": "DELAY+TREMOLO",
+        "x_axis": "TIME+LFO SPEED",
+        "y_axis": "DLY+TREM X-FADE"
+      },
+      "kp3plus_target": {
+        "index": 44,
+        "code": "LFO.5",
+        "short_name": "LFO HP&Dly",
+        "full_name": "LFO HPF+ & Delay",
+        "category": "LFO",
+        "x_axis": "Delay Time",
+        "y_axis": "HPF Level, Delay Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 44
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": null,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "LFO HPF+ & Delay (LFO.5) or LF.18 Phaser & Delay gives rhythmic modulated delay."
+    },
+    {
+      "id": "kp1_47",
+      "source": {
+        "unit": "KP1",
+        "program_number": "47",
+        "midi_pc": 46,
+        "group": "SFX",
+        "name": "3D PAN",
+        "x_axis": "PAN (L/R)",
+        "y_axis": "NEAR/FAR"
+      },
+      "kp3plus_target": {
+        "index": 59,
+        "code": "LF.20",
+        "short_name": "AutoPan",
+        "full_name": "Auto Pan",
+        "category": "LFO",
+        "x_axis": "LFO Speed",
+        "y_axis": "Mono Mix - Auto Pan",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 59
+        }
+      },
+      "fidelity": {
+        "tier": "APPROX",
+        "score": 62
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 0,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "KP3+ omits manual binaural 3D Pan; Auto Pan (LF.20) is closest stereo motion."
+    },
+    {
+      "id": "kp1_48",
+      "source": {
+        "unit": "KP1",
+        "program_number": "48",
+        "midi_pc": 47,
+        "group": "SFX",
+        "name": "VIBRATE",
+        "x_axis": "SPEED+DEPTH",
+        "y_axis": "FX BALANCE"
+      },
+      "kp3plus_target": {
+        "index": 35,
+        "code": "Md.14",
+        "short_name": "BrokenMod",
+        "full_name": "Broken Modulation",
+        "category": "Modulation",
+        "x_axis": "Frequency",
+        "y_axis": "Depth",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 35
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 100,
+        "fx_release_default": 100,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 48,
+        "suggested_hold_y": 64,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Broken Modulation (Md.14) at moderate X/Y or LF.10 Flanger with low feedback gives pitch vibrato."
+    },
+    {
+      "id": "kp1_49",
+      "source": {
+        "unit": "KP1",
+        "program_number": "49",
+        "midi_pc": 48,
+        "group": "SFX",
+        "name": "STEP FLANGER",
+        "x_axis": "FREQ (MANUAL)",
+        "y_axis": "FEEDBACK"
+      },
+      "kp3plus_target": {
+        "index": 50,
+        "code": "LF.11",
+        "short_name": "DeepFlange",
+        "full_name": "Deep Flanger",
+        "category": "LFO",
+        "x_axis": "LFO Speed",
+        "y_axis": "Feedback",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 50
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 96,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Deep Flanger (LF.11) or LF.19 Step Phaser."
+    },
+    {
+      "id": "kp1_50",
+      "source": {
+        "unit": "KP1",
+        "program_number": "50",
+        "midi_pc": 49,
+        "group": "SFX",
+        "name": "STEP PHASER",
+        "x_axis": "LFO SPEED",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 58,
+        "code": "LF.19",
+        "short_name": "StepPhaser",
+        "full_name": "Step Phaser",
+        "category": "LFO",
+        "x_axis": "Frequency",
+        "y_axis": "Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 58
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 100,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 80,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Step Phaser (LF.19) direct match."
+    },
+    {
+      "id": "kp1_51",
+      "source": {
+        "unit": "KP1",
+        "program_number": "51",
+        "midi_pc": 50,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY1",
+        "x_axis": "LOOP TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 118,
+        "code": "SMP.1",
+        "short_name": "SmplEndPnt",
+        "full_name": "Sample End Point",
+        "category": "Sampler",
+        "x_axis": "Loop End Time",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 118
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "SAMPLER HPF TRAP: KP3+ SMP.1 maps Y=HPF Cutoff & Resonance (NOT playback level!). Route KP1 Y (FX Level) -> CC#94 FX Depth / CC#93 Level Slider and clamp KP3+ Pad Y=0. | Sample End Point (SMP.1) or LoP.1 for live input capture; load sample into Bank A-D."
+    },
+    {
+      "id": "kp1_52",
+      "source": {
+        "unit": "KP1",
+        "program_number": "52",
+        "midi_pc": 51,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY2",
+        "x_axis": "FORWARD/REVERSE",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 120,
+        "code": "SMP.3",
+        "short_name": "SmplFw/Rvs",
+        "full_name": "Sample Forward/Reverse",
+        "category": "Sampler",
+        "x_axis": "Reverse - Forward (x1 speed)",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 120
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "SAMPLER HPF TRAP: KP3+ SMP.3 maps Y=HPF Cutoff & Resonance. Route KP1 Y (FX Level) -> CC#94 FX Depth and clamp KP3+ Pad Y=0 so full-range audio plays back. | Sample Forward/Reverse (SMP.3) direct scratch/scrub match."
+    },
+    {
+      "id": "kp1_53",
+      "source": {
+        "unit": "KP1",
+        "program_number": "53",
+        "midi_pc": 52,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY3",
+        "x_axis": "TIME STRETCH",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 123,
+        "code": "SMP.6",
+        "short_name": "SmplStrtch",
+        "full_name": "Sample Time Stretch",
+        "category": "Sampler",
+        "x_axis": "Slow - x1 speed - Fast",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 123
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "SAMPLER HPF TRAP: KP3+ SMP.6 maps Y=HPF Cutoff & Resonance. Route KP1 Y (FX Level) -> CC#94 FX Depth and clamp KP3+ Pad Y=0. | Sample Time Stretch (SMP.6) direct match."
+    },
+    {
+      "id": "kp1_54",
+      "source": {
+        "unit": "KP1",
+        "program_number": "54",
+        "midi_pc": 53,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY1 (*AUTO REC)",
+        "x_axis": "LOOP TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 98,
+        "code": "LoP.1",
+        "short_name": "LooperF/R",
+        "full_name": "Looper Forward/Reverse",
+        "category": "Looper",
+        "x_axis": "Looper Beat",
+        "y_axis": "Reverse - Forward",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 98
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 50,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 100,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Looper Forward/Reverse (LoP.1) grabs live audio without manual rec-stop; or SMP.1."
+    },
+    {
+      "id": "kp1_55",
+      "source": {
+        "unit": "KP1",
+        "program_number": "55",
+        "midi_pc": 54,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY2 (*AUTO REC)",
+        "x_axis": "FORWARD/REVERSE",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 103,
+        "code": "LoP.6",
+        "short_name": "ShuttleLop",
+        "full_name": "Shuttle Looper",
+        "category": "Looper",
+        "x_axis": "Looper Beat",
+        "y_axis": "LPF Cutoff Frequency",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 103
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 100,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Shuttle Looper (LoP.6) / Vinyl Looper (LP.10) captures live audio for instant scratch."
+    },
+    {
+      "id": "kp1_56",
+      "source": {
+        "unit": "KP1",
+        "program_number": "56",
+        "midi_pc": 55,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY3 (*AUTO REC)",
+        "x_axis": "TIME STRETCH",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 92,
+        "code": "Grn.1",
+        "short_name": "GrainShift",
+        "full_name": "Grain Shifter",
+        "category": "Grain Shifter",
+        "x_axis": "Cycle Speed",
+        "y_axis": "Length",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 92
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": null
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": true,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 100,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Grain Shifter (Grn.1) freezes/stretches live input in real time (or SMP.6 for sampled bank)."
+    },
+    {
+      "id": "kp1_57",
+      "source": {
+        "unit": "KP1",
+        "program_number": "57",
+        "midi_pc": 56,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY1 (DIRECT MIX TYPE)",
+        "x_axis": "LOOP TIME",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 119,
+        "code": "SMP.2",
+        "short_name": "SmplRoll",
+        "full_name": "Sample Roll",
+        "category": "Sampler",
+        "x_axis": "Sample Length",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 119
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 96,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "SAMPLER HPF TRAP: KP3+ SMP.2 maps Y=HPF Cutoff & Resonance. Route KP1 Y (FX Level) -> CC#94 FX Depth and clamp KP3+ Pad Y=0. | Sample Roll (SMP.2) with DIRECT switch lets dry signal pass alongside rolled sample."
+    },
+    {
+      "id": "kp1_58",
+      "source": {
+        "unit": "KP1",
+        "program_number": "58",
+        "midi_pc": 57,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY2 (DIRECT MIX TYPE)",
+        "x_axis": "FORWARD/REVERSE",
+        "y_axis": "FX LEVEL"
+      },
+      "kp3plus_target": {
+        "index": 120,
+        "code": "SMP.3",
+        "short_name": "SmplFw/Rvs",
+        "full_name": "Sample Forward/Reverse",
+        "category": "Sampler",
+        "x_axis": "Reverse - Forward (x1 speed)",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 120
+        }
+      },
+      "fidelity": {
+        "tier": "EXACT",
+        "score": 95
+      },
+      "axis_transform": {
+        "swap_xy": false,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": true,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 96,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "SAMPLER HPF TRAP: KP3+ SMP.3 maps Y=HPF Cutoff & Resonance. Route KP1 Y (FX Level) -> CC#94 FX Depth and clamp KP3+ Pad Y=0. | Sample Forward/Reverse (SMP.3) with DIRECT switch mixes dry input + sample."
+    },
+    {
+      "id": "kp1_59",
+      "source": {
+        "unit": "KP1",
+        "program_number": "59",
+        "midi_pc": 58,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY1+PAN",
+        "x_axis": "PAN",
+        "y_axis": "LOOP TIME"
+      },
+      "kp3plus_target": {
+        "index": 118,
+        "code": "SMP.1",
+        "short_name": "SmplEndPnt",
+        "full_name": "Sample End Point",
+        "category": "Sampler",
+        "x_axis": "Loop End Time",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 118
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Swap X/Y: KP1 Y (Loop Time) -> KP3+ X (Loop End Time); clamp KP3+ Pad Y=0 (HPF open). KP3+ Sampler has no built-in stereo pan. | Sample Roll (SMP.2); KP3+ omits manual pan on sampler programs."
+    },
+    {
+      "id": "kp1_60",
+      "source": {
+        "unit": "KP1",
+        "program_number": "60",
+        "midi_pc": 59,
+        "group": "SAMPLE/PLAY",
+        "name": "SAMPLE/PLAY2+PAN",
+        "x_axis": "PAN",
+        "y_axis": "FORWARD/REVERSE"
+      },
+      "kp3plus_target": {
+        "index": 120,
+        "code": "SMP.3",
+        "short_name": "SmplFw/Rvs",
+        "full_name": "Sample Forward/Reverse",
+        "category": "Sampler",
+        "x_axis": "Reverse - Forward (x1 speed)",
+        "y_axis": "HPF Cutoff & Resonance",
+        "midi_recall": {
+          "bank_msb": 0,
+          "bank_lsb": 0,
+          "program_change": 120
+        }
+      },
+      "fidelity": {
+        "tier": "CLOSE",
+        "score": 80
+      },
+      "axis_transform": {
+        "swap_xy": true,
+        "invert_x": false,
+        "invert_y": false,
+        "route_source_y_to_fx_depth_cc94": false,
+        "clamp_kp3p_pad_x": null,
+        "clamp_kp3p_pad_y": 0
+      },
+      "dsp_setup": {
+        "fx_depth_cc94": 127,
+        "fx_release_default": 90,
+        "bpm_sync": false,
+        "connection_mode": "DIRECT",
+        "suggested_hold_x": 64,
+        "suggested_hold_y": 0,
+        "input_gain_note": null
+      },
+      "alternative_target": null,
+      "sample_asset": null,
+      "recreation_notes": "Swap X/Y: KP1 Y (Forward/Reverse) -> KP3+ X (Reverse-Forward x1); clamp KP3+ Pad Y=0 (HPF open). KP3+ Sampler has no built-in stereo pan. | Sample Fast Forward/Reverse (SMP.4); KP3+ omits manual pan on sampler programs."
+    }
+  ]
+}

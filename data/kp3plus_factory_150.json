@@ -1,0 +1,2407 @@
+{
+  "device": "Korg Kaoss Pad KP3+ (2013)",
+  "total_programs": 150,
+  "source_manual": "https://cdn.korg.com/jp/support/download/files/8b53ee1ad932e87be13b8b989545c3e3.pdf (pp. 119-121)",
+  "programs": [
+    {
+      "index": 0,
+      "code": "FLt.1",
+      "short_name": "MorphFilt",
+      "full_name": "Morphing Filter",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 0
+      }
+    },
+    {
+      "index": 1,
+      "code": "FLt.2",
+      "short_name": "LPF",
+      "full_name": "Low Pass Filter",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 1
+      }
+    },
+    {
+      "index": 2,
+      "code": "FLt.3",
+      "short_name": "HPF",
+      "full_name": "High Pass Filter",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 2
+      }
+    },
+    {
+      "index": 3,
+      "code": "FLt.4",
+      "short_name": "BPF",
+      "full_name": "Band Pass Filter",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Mix Balance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 3
+      }
+    },
+    {
+      "index": 4,
+      "code": "FLt.5",
+      "short_name": "72dB LPF",
+      "full_name": "72dB/oct LPF",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 4
+      }
+    },
+    {
+      "index": 5,
+      "code": "FLt.6",
+      "short_name": "LPF&Delay",
+      "full_name": "LPF & Delay",
+      "category": "Filter",
+      "x_axis": "Delay Time",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 5
+      }
+    },
+    {
+      "index": 6,
+      "code": "FLt.7",
+      "short_name": "HPF&Delay",
+      "full_name": "HPF & Delay",
+      "category": "Filter",
+      "x_axis": "Delay Time",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 6
+      }
+    },
+    {
+      "index": 7,
+      "code": "FLt.8",
+      "short_name": "BPF+&Delay",
+      "full_name": "BPF+ & Delay",
+      "category": "Filter",
+      "x_axis": "Delay Time",
+      "y_axis": "BPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 7
+      }
+    },
+    {
+      "index": 8,
+      "code": "FLt.9",
+      "short_name": "LPF&Reverb",
+      "full_name": "LPF & Reverb",
+      "category": "Filter",
+      "x_axis": "Reverb Depth",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 8
+      }
+    },
+    {
+      "index": 9,
+      "code": "FL.10",
+      "short_name": "HPF&Reverb",
+      "full_name": "HPF & Reverb",
+      "category": "Filter",
+      "x_axis": "Reverb Depth",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 9
+      }
+    },
+    {
+      "index": 10,
+      "code": "FL.11",
+      "short_name": "BPF+&Rvb",
+      "full_name": "BPF+&Reverb",
+      "category": "Filter",
+      "x_axis": "Reverb Depth",
+      "y_axis": "BPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 10
+      }
+    },
+    {
+      "index": 11,
+      "code": "FL.12",
+      "short_name": "VowelFilt",
+      "full_name": "Vowel Filter",
+      "category": "Filter",
+      "x_axis": "1st & 2nd Formant",
+      "y_axis": "1st & 2nd Formant",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 11
+      }
+    },
+    {
+      "index": 12,
+      "code": "FL.13",
+      "short_name": "PhoneFilt",
+      "full_name": "Telephone Filter",
+      "category": "Filter",
+      "x_axis": "Mono - Stereo",
+      "y_axis": "Tone",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 12
+      }
+    },
+    {
+      "index": 13,
+      "code": "FL.14",
+      "short_name": "RadioFilt",
+      "full_name": "Radio Filter",
+      "category": "Filter",
+      "x_axis": "Band Width",
+      "y_axis": "Noise Level",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 13
+      }
+    },
+    {
+      "index": 14,
+      "code": "FL.15",
+      "short_name": "RadioIso",
+      "full_name": "Radio Isolator",
+      "category": "Filter",
+      "x_axis": "Mid+Low - Mid - Mid+Hi",
+      "y_axis": "Level & Drive",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 14
+      }
+    },
+    {
+      "index": 15,
+      "code": "FL.16",
+      "short_name": "Center Cut",
+      "full_name": "Center Canceler",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 55,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 15
+      }
+    },
+    {
+      "index": 16,
+      "code": "FL.17",
+      "short_name": "MidCutFilt",
+      "full_name": "Mid Cut Filter",
+      "category": "Filter",
+      "x_axis": "Cutoff Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 16
+      }
+    },
+    {
+      "index": 17,
+      "code": "FL.18",
+      "short_name": "Isolator",
+      "full_name": "Isolator",
+      "category": "Filter",
+      "x_axis": "Low - Mid - Hi",
+      "y_axis": "Level & Drive",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 17
+      }
+    },
+    {
+      "index": 18,
+      "code": "FL.19",
+      "short_name": "Iso&Dist",
+      "full_name": "Isolator & Distortion",
+      "category": "Filter",
+      "x_axis": "Low - Mid - Hi",
+      "y_axis": "Distortion",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 18
+      }
+    },
+    {
+      "index": 19,
+      "code": "FL.20",
+      "short_name": "Iso&Delay",
+      "full_name": "Isolator & Delay",
+      "category": "Filter",
+      "x_axis": "Low - Mid - Hi",
+      "y_axis": "Delay Depth",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 19
+      }
+    },
+    {
+      "index": 20,
+      "code": "Eq.1",
+      "short_name": "4bandEQ",
+      "full_name": "4 Band Equalizer",
+      "category": "EQ",
+      "x_axis": "Band1-2-3-4",
+      "y_axis": "Band Level",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 20
+      }
+    },
+    {
+      "index": 21,
+      "code": "Eq.2",
+      "short_name": "8bandEQ",
+      "full_name": "8 Band Equalizer",
+      "category": "EQ",
+      "x_axis": "Band1-2-3-4-5-6-7-8",
+      "y_axis": "Band Level",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 21
+      }
+    },
+    {
+      "index": 22,
+      "code": "Mod.1",
+      "short_name": "VinylBreak",
+      "full_name": "Vinyl Break",
+      "category": "Modulation",
+      "x_axis": "Break Time",
+      "y_axis": "Scratch",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 22
+      }
+    },
+    {
+      "index": 23,
+      "code": "Mod.2",
+      "short_name": "BreakVerb",
+      "full_name": "Break Reverb",
+      "category": "Modulation",
+      "x_axis": "Break Time",
+      "y_axis": "Scratch",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 23
+      }
+    },
+    {
+      "index": 24,
+      "code": "Mod.3",
+      "short_name": "JET+",
+      "full_name": "Jet +",
+      "category": "Modulation",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 24
+      }
+    },
+    {
+      "index": 25,
+      "code": "Mod.4",
+      "short_name": "JET-",
+      "full_name": "Jet -",
+      "category": "Modulation",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 25
+      }
+    },
+    {
+      "index": 26,
+      "code": "Mod.5",
+      "short_name": "ManuPhaser",
+      "full_name": "Manual Phaser",
+      "category": "Modulation",
+      "x_axis": "Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 26
+      }
+    },
+    {
+      "index": 27,
+      "code": "Mod.6",
+      "short_name": "TalkFilter",
+      "full_name": "Talk Filter",
+      "category": "Modulation",
+      "x_axis": "1st Formant",
+      "y_axis": "2nd Formant",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 27
+      }
+    },
+    {
+      "index": 28,
+      "code": "Mod.7",
+      "short_name": "DigiTalk",
+      "full_name": "Digi Talk",
+      "category": "Modulation",
+      "x_axis": "1st Formant",
+      "y_axis": "2nd Formant",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 28
+      }
+    },
+    {
+      "index": 29,
+      "code": "Mod.8",
+      "short_name": "Duck Comp",
+      "full_name": "Ducking Compressor",
+      "category": "Modulation",
+      "x_axis": "Sensitivity",
+      "y_axis": "Depth",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 29
+      }
+    },
+    {
+      "index": 30,
+      "code": "Mod.9",
+      "short_name": "Compressor",
+      "full_name": "Compressor",
+      "category": "Modulation",
+      "x_axis": "Sensitivity",
+      "y_axis": "Attack",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 30
+      }
+    },
+    {
+      "index": 31,
+      "code": "Md.10",
+      "short_name": "LowComp",
+      "full_name": "Low Compressor",
+      "category": "Modulation",
+      "x_axis": "Sensitivity",
+      "y_axis": "Attack",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 31
+      }
+    },
+    {
+      "index": 32,
+      "code": "Md.11",
+      "short_name": "Decimator",
+      "full_name": "Decimator",
+      "category": "Modulation",
+      "x_axis": "Sampling Frequency",
+      "y_axis": "Sampling Bit",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 32
+      }
+    },
+    {
+      "index": 33,
+      "code": "Md.12",
+      "short_name": "Decima&HPF",
+      "full_name": "Decimator & HPF",
+      "category": "Modulation",
+      "x_axis": "Decimator Frequency & Bit",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 33
+      }
+    },
+    {
+      "index": 34,
+      "code": "Md.13",
+      "short_name": "FuzzDist",
+      "full_name": "Fuzz Distortion",
+      "category": "Modulation",
+      "x_axis": "Low Boost - Low Cut",
+      "y_axis": "Distortion",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 34
+      }
+    },
+    {
+      "index": 35,
+      "code": "Md.14",
+      "short_name": "BrokenMod",
+      "full_name": "Broken Modulation",
+      "category": "Modulation",
+      "x_axis": "Frequency",
+      "y_axis": "Depth",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 35
+      }
+    },
+    {
+      "index": 36,
+      "code": "Md.15",
+      "short_name": "RingMod&HP",
+      "full_name": "Ring Mod & HPF",
+      "category": "Modulation",
+      "x_axis": "Ring Mod Frequency",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 36
+      }
+    },
+    {
+      "index": 37,
+      "code": "Md.16",
+      "short_name": "PitchShift",
+      "full_name": "Pitch Shifter & HPF",
+      "category": "Modulation",
+      "x_axis": "Pitch Shift",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 37
+      }
+    },
+    {
+      "index": 38,
+      "code": "Md.17",
+      "short_name": "MidPitch",
+      "full_name": "Mid Pitch Shifter",
+      "category": "Modulation",
+      "x_axis": "Pitch Shift",
+      "y_axis": "Mix Balance",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 38
+      }
+    },
+    {
+      "index": 39,
+      "code": "Md.18",
+      "short_name": "Pitch&Dly",
+      "full_name": "Pitch Shifter & Delay",
+      "category": "Modulation",
+      "x_axis": "Pitch Shift",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 39
+      }
+    },
+    {
+      "index": 40,
+      "code": "LFO.1",
+      "short_name": "Jag Filter",
+      "full_name": "Jag Filter",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Reverse - Forward",
+      "fx_release_default": 64,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 40
+      }
+    },
+    {
+      "index": 41,
+      "code": "LFO.2",
+      "short_name": "LFO LPF",
+      "full_name": "LFO LPF",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 41
+      }
+    },
+    {
+      "index": 42,
+      "code": "LFO.3",
+      "short_name": "LFO HPF",
+      "full_name": "LFO HPF",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 42
+      }
+    },
+    {
+      "index": 43,
+      "code": "LFO.4",
+      "short_name": "LFO BPF+",
+      "full_name": "LFO BPF+",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 43
+      }
+    },
+    {
+      "index": 44,
+      "code": "LFO.5",
+      "short_name": "LFO HP&Dly",
+      "full_name": "LFO HPF+ & Delay",
+      "category": "LFO",
+      "x_axis": "Delay Time",
+      "y_axis": "HPF Level, Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 44
+      }
+    },
+    {
+      "index": 45,
+      "code": "LFO.6",
+      "short_name": "InfinitHP+",
+      "full_name": "Infinite LFO HPF+",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 45
+      }
+    },
+    {
+      "index": 46,
+      "code": "LFO.7",
+      "short_name": "RandomLPF",
+      "full_name": "Random LFO LPF",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "LFO Depth",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 46
+      }
+    },
+    {
+      "index": 47,
+      "code": "LFO.8",
+      "short_name": "RandomHPF+",
+      "full_name": "Random LFO HPF+",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "LFO Depth",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 47
+      }
+    },
+    {
+      "index": 48,
+      "code": "LFO.9",
+      "short_name": "Yoi Yoi",
+      "full_name": "Yoi Yoi",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Yoi Level",
+      "fx_release_default": 64,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 48
+      }
+    },
+    {
+      "index": 49,
+      "code": "LF.10",
+      "short_name": "Flanger",
+      "full_name": "Flanger",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 49
+      }
+    },
+    {
+      "index": 50,
+      "code": "LF.11",
+      "short_name": "DeepFlange",
+      "full_name": "Deep Flanger",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 50
+      }
+    },
+    {
+      "index": 51,
+      "code": "LF.12",
+      "short_name": "MidFlanger",
+      "full_name": "Mid Flanger",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 51
+      }
+    },
+    {
+      "index": 52,
+      "code": "LF.13",
+      "short_name": "Flange&LPF",
+      "full_name": "Flanger & LPF",
+      "category": "LFO",
+      "x_axis": "Flanger LFO Speed",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 52
+      }
+    },
+    {
+      "index": 53,
+      "code": "LF.14",
+      "short_name": "Flange&Dly",
+      "full_name": "Flanger & Delay",
+      "category": "LFO",
+      "x_axis": "Delay Time",
+      "y_axis": "Flanger Feedback, Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 53
+      }
+    },
+    {
+      "index": 54,
+      "code": "LF.15",
+      "short_name": "InfiniFlng",
+      "full_name": "Infinit LFO Flanger",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 54
+      }
+    },
+    {
+      "index": 55,
+      "code": "LF.16",
+      "short_name": "Phaser",
+      "full_name": "Phaser",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 55
+      }
+    },
+    {
+      "index": 56,
+      "code": "LF.17",
+      "short_name": "MidPhaser",
+      "full_name": "Mid Phaser",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 56
+      }
+    },
+    {
+      "index": 57,
+      "code": "LF.18",
+      "short_name": "Phaser&Dly",
+      "full_name": "Phaser & Delay",
+      "category": "LFO",
+      "x_axis": "Delay Time",
+      "y_axis": "Phaser Resonance, Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 57
+      }
+    },
+    {
+      "index": 58,
+      "code": "LF.19",
+      "short_name": "StepPhaser",
+      "full_name": "Step Phaser",
+      "category": "LFO",
+      "x_axis": "Frequency",
+      "y_axis": "Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 58
+      }
+    },
+    {
+      "index": 59,
+      "code": "LF.20",
+      "short_name": "AutoPan",
+      "full_name": "Auto Pan",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "Mono Mix - Auto Pan",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 59
+      }
+    },
+    {
+      "index": 60,
+      "code": "LF.21",
+      "short_name": "MidAutoPan",
+      "full_name": "Mid Auto Pan",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "LFO Depth",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 60
+      }
+    },
+    {
+      "index": 61,
+      "code": "LF.22",
+      "short_name": "Slicer",
+      "full_name": "Slicer",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "LFO Depth",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 61
+      }
+    },
+    {
+      "index": 62,
+      "code": "LF.23",
+      "short_name": "MidSlicer",
+      "full_name": "Mid Slicer",
+      "category": "LFO",
+      "x_axis": "LFO Speed",
+      "y_axis": "LFO Depth",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 62
+      }
+    },
+    {
+      "index": 63,
+      "code": "LF.24",
+      "short_name": "Slicer&LPF",
+      "full_name": "Slicer & LPF",
+      "category": "LFO",
+      "x_axis": "Slicer LFO Speed",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 63
+      }
+    },
+    {
+      "index": 64,
+      "code": "LF.25",
+      "short_name": "Slicer&HPF",
+      "full_name": "Slicer & HPF",
+      "category": "LFO",
+      "x_axis": "Slicer LFO Speed",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 64
+      }
+    },
+    {
+      "index": 65,
+      "code": "LF.26",
+      "short_name": "Gate&LPF",
+      "full_name": "Audio Gate & LPF",
+      "category": "LFO",
+      "x_axis": "Gate Pattern",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 65
+      }
+    },
+    {
+      "index": 66,
+      "code": "LF.27",
+      "short_name": "Gate&HPF",
+      "full_name": "Audio Gate & HPF",
+      "category": "LFO",
+      "x_axis": "Gate Pattern",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 66
+      }
+    },
+    {
+      "index": 67,
+      "code": "dLY.1",
+      "short_name": "Delay",
+      "full_name": "Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 67
+      }
+    },
+    {
+      "index": 68,
+      "code": "dLY.2",
+      "short_name": "Echo Break",
+      "full_name": "Echo Break",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Feedback",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 68
+      }
+    },
+    {
+      "index": 69,
+      "code": "dLY.3",
+      "short_name": "RsEchoBrk",
+      "full_name": "Reverse Echo Break",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Forward - Reverse",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 69
+      }
+    },
+    {
+      "index": 70,
+      "code": "dLY.4",
+      "short_name": "Lofi Echo",
+      "full_name": "LoFi Echo Break",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Decimator Depth",
+      "fx_release_default": 100,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 70
+      }
+    },
+    {
+      "index": 71,
+      "code": "dLY.5",
+      "short_name": "One Delay",
+      "full_name": "One Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "HPF Cutoff",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 71
+      }
+    },
+    {
+      "index": 72,
+      "code": "dLY.6",
+      "short_name": "TapeEcho",
+      "full_name": "Tape Echo",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 72
+      }
+    },
+    {
+      "index": 73,
+      "code": "dLY.7",
+      "short_name": "DubEcho",
+      "full_name": "Dub Echo",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Tone",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 73
+      }
+    },
+    {
+      "index": 74,
+      "code": "dLY.8",
+      "short_name": "FdbckEcho",
+      "full_name": "Feedback Echo",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 74
+      }
+    },
+    {
+      "index": 75,
+      "code": "dLY.9",
+      "short_name": "SmoothDly",
+      "full_name": "Smooth Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 75
+      }
+    },
+    {
+      "index": 76,
+      "code": "dL.10",
+      "short_name": "LowCutDly",
+      "full_name": "Low Cut Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 76
+      }
+    },
+    {
+      "index": 77,
+      "code": "dL.11",
+      "short_name": "PingPongDl",
+      "full_name": "Ping Pong Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 77
+      }
+    },
+    {
+      "index": 78,
+      "code": "dL.12",
+      "short_name": "LCR Delay",
+      "full_name": "LCR Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 78
+      }
+    },
+    {
+      "index": 79,
+      "code": "dL.13",
+      "short_name": "3bandDelay",
+      "full_name": "3 band Delay",
+      "category": "Delay",
+      "x_axis": "Low - Mid - Hi",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 79
+      }
+    },
+    {
+      "index": 80,
+      "code": "dL.14",
+      "short_name": "RvsDlyMix",
+      "full_name": "Reverse Delay Mix",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 80
+      }
+    },
+    {
+      "index": 81,
+      "code": "dL.15",
+      "short_name": "3bandRvsDl",
+      "full_name": "3 band Reverse Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Low - Mid - Hi",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 81
+      }
+    },
+    {
+      "index": 82,
+      "code": "dL.16",
+      "short_name": "GateRvbDly",
+      "full_name": "Gate Reverb & Delay",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth, Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 82
+      }
+    },
+    {
+      "index": 83,
+      "code": "dL.17",
+      "short_name": "Delay&Rvb",
+      "full_name": "Delay & Reverb",
+      "category": "Delay",
+      "x_axis": "Delay Time",
+      "y_axis": "Delay Depth, Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 83
+      }
+    },
+    {
+      "index": 84,
+      "code": "rEV.1",
+      "short_name": "PumpReverb",
+      "full_name": "Pump Reverb",
+      "category": "Reverb",
+      "x_axis": "Reverb Time",
+      "y_axis": "Pump Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 84
+      }
+    },
+    {
+      "index": 85,
+      "code": "rEV.2",
+      "short_name": "FreezeVerb",
+      "full_name": "Freeze Reverb",
+      "category": "Reverb",
+      "x_axis": "Reverb Tone",
+      "y_axis": "Mix Balance",
+      "fx_release_default": 100,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 85
+      }
+    },
+    {
+      "index": 86,
+      "code": "rEV.3",
+      "short_name": "Reverbreak",
+      "full_name": "Reverb Break",
+      "category": "Reverb",
+      "x_axis": "Reverb Tone",
+      "y_axis": "Slice Depth",
+      "fx_release_default": 108,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 86
+      }
+    },
+    {
+      "index": 87,
+      "code": "rEV.4",
+      "short_name": "Reverb",
+      "full_name": "Reverb",
+      "category": "Reverb",
+      "x_axis": "Reverb Time",
+      "y_axis": "Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 87
+      }
+    },
+    {
+      "index": 88,
+      "code": "rEV.5",
+      "short_name": "Reverb2",
+      "full_name": "Reverb 2",
+      "category": "Reverb",
+      "x_axis": "Reverb Time",
+      "y_axis": "Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 88
+      }
+    },
+    {
+      "index": 89,
+      "code": "rEV.6",
+      "short_name": "SpringRvb",
+      "full_name": "Spring Reverb",
+      "category": "Reverb",
+      "x_axis": "Reverb Time",
+      "y_axis": "Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 89
+      }
+    },
+    {
+      "index": 90,
+      "code": "rEV.7",
+      "short_name": "GateReverb",
+      "full_name": "Gate Reverb",
+      "category": "Reverb",
+      "x_axis": "Gate Time",
+      "y_axis": "Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 90
+      }
+    },
+    {
+      "index": 91,
+      "code": "rEV.8",
+      "short_name": "ReversGate",
+      "full_name": "Reverse Gate Reverb",
+      "category": "Reverb",
+      "x_axis": "Gate Time",
+      "y_axis": "Reverb Depth",
+      "fx_release_default": null,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 91
+      }
+    },
+    {
+      "index": 92,
+      "code": "Grn.1",
+      "short_name": "GrainShift",
+      "full_name": "Grain Shifter",
+      "category": "Grain Shifter",
+      "x_axis": "Cycle Speed",
+      "y_axis": "Length",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 92
+      }
+    },
+    {
+      "index": 93,
+      "code": "Grn.2",
+      "short_name": "Beat Grain",
+      "full_name": "Beat Grain",
+      "category": "Grain Shifter",
+      "x_axis": "Cycle Speed",
+      "y_axis": "Length",
+      "fx_release_default": 64,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 93
+      }
+    },
+    {
+      "index": 94,
+      "code": "Grn.3",
+      "short_name": "MidGrain",
+      "full_name": "Mid Grain Shifter",
+      "category": "Grain Shifter",
+      "x_axis": "Cycle Speed",
+      "y_axis": "Length",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 94
+      }
+    },
+    {
+      "index": 95,
+      "code": "Grn.4",
+      "short_name": "MidGrain+",
+      "full_name": "Mid Grain Shifter+",
+      "category": "Grain Shifter",
+      "x_axis": "Cycle Speed",
+      "y_axis": "Length",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 95
+      }
+    },
+    {
+      "index": 96,
+      "code": "Grn.5",
+      "short_name": "Grain&HPF",
+      "full_name": "Grain&HPF",
+      "category": "Grain Shifter",
+      "x_axis": "Grain Cycle Speed & Length",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 96
+      }
+    },
+    {
+      "index": 97,
+      "code": "Grn.6",
+      "short_name": "StuttGrain",
+      "full_name": "Stutter Grain",
+      "category": "Grain Shifter",
+      "x_axis": "Cycle Speed",
+      "y_axis": "Decimator Depth",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 97
+      }
+    },
+    {
+      "index": 98,
+      "code": "LoP.1",
+      "short_name": "LooperF/R",
+      "full_name": "Looper Forward/Reverse",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Reverse - Forward",
+      "fx_release_default": 50,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 98
+      }
+    },
+    {
+      "index": 99,
+      "code": "LoP.2",
+      "short_name": "BreakLoop",
+      "full_name": "Break Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Break Time",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 99
+      }
+    },
+    {
+      "index": 100,
+      "code": "LoP.3",
+      "short_name": "Loop&Rvs",
+      "full_name": "Looper & Reverse Delay",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "HPF Cutoff Frequency",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 100
+      }
+    },
+    {
+      "index": 101,
+      "code": "LoP.4",
+      "short_name": "FreezeLoop",
+      "full_name": "Freeze Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Mix Balance",
+      "fx_release_default": 93,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 101
+      }
+    },
+    {
+      "index": 102,
+      "code": "LoP.5",
+      "short_name": "HighLooper",
+      "full_name": "High Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Mix Balance",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 102
+      }
+    },
+    {
+      "index": 103,
+      "code": "LoP.6",
+      "short_name": "ShuttleLop",
+      "full_name": "Shuttle Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "LPF Cutoff Frequency",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 103
+      }
+    },
+    {
+      "index": 104,
+      "code": "LoP.7",
+      "short_name": "SliceLoop",
+      "full_name": "Slice Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Slice Position",
+      "fx_release_default": 50,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 104
+      }
+    },
+    {
+      "index": 105,
+      "code": "LoP.8",
+      "short_name": "BreakLoop2",
+      "full_name": "Loop Breaker",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Scratch",
+      "fx_release_default": 0,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 105
+      }
+    },
+    {
+      "index": 106,
+      "code": "LoP.9",
+      "short_name": "KP2 Looper",
+      "full_name": "KP2 Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "LPF Cutoff Frequency",
+      "fx_release_default": 0,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 106
+      }
+    },
+    {
+      "index": 107,
+      "code": "LP.10",
+      "short_name": "VinylLoop",
+      "full_name": "Vinyl Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Reverse - Forward (Pitch)",
+      "fx_release_default": 50,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 107
+      }
+    },
+    {
+      "index": 108,
+      "code": "LP.11",
+      "short_name": "RewindLoop",
+      "full_name": "Rewind Spin Looper",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Rewind Spin - Forward",
+      "fx_release_default": 50,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 108
+      }
+    },
+    {
+      "index": 109,
+      "code": "LP.12",
+      "short_name": "Looper&LPF",
+      "full_name": "Looper & LPF",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": 50,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 109
+      }
+    },
+    {
+      "index": 110,
+      "code": "LP.13",
+      "short_name": "Looper&HPF",
+      "full_name": "Looper & HPF",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 50,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 110
+      }
+    },
+    {
+      "index": 111,
+      "code": "LP.14",
+      "short_name": "Loop&Flang",
+      "full_name": "Looper & Flanger",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Flanger Feedback",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 111
+      }
+    },
+    {
+      "index": 112,
+      "code": "LP.15",
+      "short_name": "Loop&Pitch",
+      "full_name": "Looper & Pitch Shifter",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Pitch Shift",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 112
+      }
+    },
+    {
+      "index": 113,
+      "code": "LP.16",
+      "short_name": "Loop&Decim",
+      "full_name": "Looper & Decimator",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Decimator Frequency & Bit",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 113
+      }
+    },
+    {
+      "index": 114,
+      "code": "LP.17",
+      "short_name": "LoopIso&HP",
+      "full_name": "Looper, Isolator & HPF",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 114
+      }
+    },
+    {
+      "index": 115,
+      "code": "LP.18",
+      "short_name": "Loop&Iso+",
+      "full_name": "Looper & Isolator+",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Low - Mid - Hi",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 115
+      }
+    },
+    {
+      "index": 116,
+      "code": "LP.19",
+      "short_name": "Loop&OSC",
+      "full_name": "Looper & OSC",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Oscillator Pitch, etc.",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 116
+      }
+    },
+    {
+      "index": 117,
+      "code": "LP.20",
+      "short_name": "Loop&Noise",
+      "full_name": "Looper & Noise",
+      "category": "Looper",
+      "x_axis": "Looper Beat",
+      "y_axis": "Noise Level, etc.",
+      "fx_release_default": 90,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 117
+      }
+    },
+    {
+      "index": 118,
+      "code": "SMP.1",
+      "short_name": "SmplEndPnt",
+      "full_name": "Sample End Point",
+      "category": "Sampler",
+      "x_axis": "Loop End Time",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 118
+      }
+    },
+    {
+      "index": 119,
+      "code": "SMP.2",
+      "short_name": "SmplRoll",
+      "full_name": "Sample Roll",
+      "category": "Sampler",
+      "x_axis": "Sample Length",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 119
+      }
+    },
+    {
+      "index": 120,
+      "code": "SMP.3",
+      "short_name": "SmplFw/Rvs",
+      "full_name": "Sample Forward/Reverse",
+      "category": "Sampler",
+      "x_axis": "Reverse - Forward (x1 speed)",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 120
+      }
+    },
+    {
+      "index": 121,
+      "code": "SMP.4",
+      "short_name": "SmpFastF/R",
+      "full_name": "Sample Fast Forward/Reverse",
+      "category": "Sampler",
+      "x_axis": "Reverse - Forward (x4 speed)",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 121
+      }
+    },
+    {
+      "index": 122,
+      "code": "SMP.5",
+      "short_name": "SmplF/R&Dl",
+      "full_name": "Sample Forward/Reverse & Delay",
+      "category": "Sampler",
+      "x_axis": "Reverse - Forward (x1 speed)",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 122
+      }
+    },
+    {
+      "index": 123,
+      "code": "SMP.6",
+      "short_name": "SmplStrtch",
+      "full_name": "Sample Time Stretch",
+      "category": "Sampler",
+      "x_axis": "Slow - x1 speed - Fast",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 123
+      }
+    },
+    {
+      "index": 124,
+      "code": "SMP.7",
+      "short_name": "SmplGrain",
+      "full_name": "Sample Grain",
+      "category": "Sampler",
+      "x_axis": "Start Point",
+      "y_axis": "Sample Length",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 124
+      }
+    },
+    {
+      "index": 125,
+      "code": "CrS.1",
+      "short_name": "4smpXFader",
+      "full_name": "Cross Fade & Roll",
+      "category": "CrossFade",
+      "x_axis": "Bank1-Bank2-Bank3-Bank4",
+      "y_axis": "Sample Length",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 125
+      }
+    },
+    {
+      "index": 126,
+      "code": "CrS.2",
+      "short_name": "XFadeStrch",
+      "full_name": "Cross Fade & Time Stretch",
+      "category": "CrossFade",
+      "x_axis": "Bank1-Bank2-Bank3-Bank4",
+      "y_axis": "x1 speed - Slow",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 126
+      }
+    },
+    {
+      "index": 127,
+      "code": "CrS.3",
+      "short_name": "XFade&LPF",
+      "full_name": "Cross Fade & LPF",
+      "category": "CrossFade",
+      "x_axis": "Bank1-Bank2-Bank3-Bank4",
+      "y_axis": "LPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 0,
+        "program_change": 127
+      }
+    },
+    {
+      "index": 128,
+      "code": "CrS.4",
+      "short_name": "XFade&HPF",
+      "full_name": "Cross Fade & HPF",
+      "category": "CrossFade",
+      "x_axis": "Bank1-Bank2-Bank3-Bank4",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 0
+      }
+    },
+    {
+      "index": 129,
+      "code": "drM.1",
+      "short_name": "HouseBeat",
+      "full_name": "House Beat",
+      "category": "Drum",
+      "x_axis": "Pattern",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 1
+      }
+    },
+    {
+      "index": 130,
+      "code": "drM.2",
+      "short_name": "BeatBox",
+      "full_name": "Beat Box",
+      "category": "Drum",
+      "x_axis": "Pattern",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 2
+      }
+    },
+    {
+      "index": 131,
+      "code": "drM.3",
+      "short_name": "TribalBeat",
+      "full_name": "Tribal Beat",
+      "category": "Drum",
+      "x_axis": "Percussion Tone",
+      "y_axis": "Percussion Noise, Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 3
+      }
+    },
+    {
+      "index": 132,
+      "code": "drM.4",
+      "short_name": "ElectrBeat",
+      "full_name": "Electro Beat",
+      "category": "Drum",
+      "x_axis": "Snare Drum Tone",
+      "y_axis": "Delay Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 4
+      }
+    },
+    {
+      "index": 133,
+      "code": "drM.5",
+      "short_name": "PadDrum1",
+      "full_name": "Pad Drum 1",
+      "category": "Drum",
+      "x_axis": "Drum Tone",
+      "y_axis": "Decay",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 5
+      }
+    },
+    {
+      "index": 134,
+      "code": "drM.6",
+      "short_name": "PadDrum2",
+      "full_name": "Pad Drum 2",
+      "category": "Drum",
+      "x_axis": "Drum Tone",
+      "y_axis": "Decay",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 6
+      }
+    },
+    {
+      "index": 135,
+      "code": "Syn.1",
+      "short_name": "SawBass",
+      "full_name": "Unison Saw Bass",
+      "category": "Synth",
+      "x_axis": "Synth Pitch",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 7
+      }
+    },
+    {
+      "index": 136,
+      "code": "Syn.2",
+      "short_name": "SquBass",
+      "full_name": "Unison Square Bass",
+      "category": "Synth",
+      "x_axis": "Synth Pitch",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 8
+      }
+    },
+    {
+      "index": 137,
+      "code": "Syn.3",
+      "short_name": "Pump Noize",
+      "full_name": "Pump Noise",
+      "category": "Synth",
+      "x_axis": "Noise Tone",
+      "y_axis": "Pump Depth",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 9
+      }
+    },
+    {
+      "index": 138,
+      "code": "Syn.4",
+      "short_name": "Lofi Talk",
+      "full_name": "LoFi Synth",
+      "category": "Synth",
+      "x_axis": "Synth Pitch",
+      "y_axis": "1st & 2nd Formant",
+      "fx_release_default": 64,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 10
+      }
+    },
+    {
+      "index": 139,
+      "code": "Syn.5",
+      "short_name": "MetalicSyn",
+      "full_name": "Metalic Synth",
+      "category": "Synth",
+      "x_axis": "Synth Pitch, BPF Cutoff",
+      "y_axis": "LFO Speed",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 11
+      }
+    },
+    {
+      "index": 140,
+      "code": "Syn.6",
+      "short_name": "Siren",
+      "full_name": "Siren",
+      "category": "Synth",
+      "x_axis": "LFO Speed",
+      "y_axis": "LFO Intensity",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 12
+      }
+    },
+    {
+      "index": 141,
+      "code": "Syn.7",
+      "short_name": "LFOSin",
+      "full_name": "LFO Sin",
+      "category": "Synth",
+      "x_axis": "Synth Pitch, LFO Speed",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 13
+      }
+    },
+    {
+      "index": 142,
+      "code": "Syn.8",
+      "short_name": "LFOSqu",
+      "full_name": "LFO Squ",
+      "category": "Synth",
+      "x_axis": "Synth Pitch, LFO Speed",
+      "y_axis": "HPF Cutoff & Resonance",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 14
+      }
+    },
+    {
+      "index": 143,
+      "code": "Syn.9",
+      "short_name": "Resonator",
+      "full_name": "Resonator",
+      "category": "Synth",
+      "x_axis": "LPF Cutoff Frequency",
+      "y_axis": "LFO Speed",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 15
+      }
+    },
+    {
+      "index": 144,
+      "code": "SY.10",
+      "short_name": "SynLooper",
+      "full_name": "Synth & Looper",
+      "category": "Synth",
+      "x_axis": "Synth Tone",
+      "y_axis": "Looper Off - Looper On",
+      "fx_release_default": null,
+      "bpm_sync": true,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 16
+      }
+    },
+    {
+      "index": 145,
+      "code": "Voc.1",
+      "short_name": "Vocoder",
+      "full_name": "Vocoder",
+      "category": "Vocoder",
+      "x_axis": "Pitch",
+      "y_axis": "Vocoder Tone",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 17
+      }
+    },
+    {
+      "index": 146,
+      "code": "Voc.2",
+      "short_name": "Voc Bass",
+      "full_name": "Bass Vocoder",
+      "category": "Vocoder",
+      "x_axis": "Pitch",
+      "y_axis": "Vocoder Tone",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 18
+      }
+    },
+    {
+      "index": 147,
+      "code": "Voc.3",
+      "short_name": "Vocoder M7",
+      "full_name": "Vocoder Maj7",
+      "category": "Vocoder",
+      "x_axis": "Pitch",
+      "y_axis": "Vocoder Tone",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 19
+      }
+    },
+    {
+      "index": 148,
+      "code": "Voc.4",
+      "short_name": "Vocoder m7",
+      "full_name": "Vocoder min7",
+      "category": "Vocoder",
+      "x_axis": "Pitch",
+      "y_axis": "Vocoder Tone",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 20
+      }
+    },
+    {
+      "index": 149,
+      "code": "Voc.5",
+      "short_name": "VocoderMix",
+      "full_name": "Vocoder Mix",
+      "category": "Vocoder",
+      "x_axis": "Pitch",
+      "y_axis": "Mix Balance",
+      "fx_release_default": 90,
+      "bpm_sync": false,
+      "midi": {
+        "bank_msb": 0,
+        "bank_lsb": 1,
+        "program_change": 21
+      }
+    }
+  ]
+}
